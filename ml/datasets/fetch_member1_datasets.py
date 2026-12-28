@@ -121,7 +121,7 @@ def main() -> None:
         record_entry(entries, "openfda_recalls", recall_url, "CC0 / US Public Domain (openFDA)", None, None, "failed", str(exc))
         print(f"[FAIL] openFDA Recalls: {exc}")
 
-    # 3. DailyMed Web Services (small JSON subset + up to 5 SPL XMLs)
+    # 3. DailyMed Web Services (small JSON subset + up to 3 SPL XMLs)
     dm_url = "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?pagesize=10&page=1"
     try:
         raw = fetch_bytes(dm_url)
@@ -169,6 +169,7 @@ def main() -> None:
     # 4. PubChem PUG REST properties for the 5 P0 raw materials
     compounds = ["Acetaminophen", "Microcrystalline cellulose", "Magnesium stearate", "Amoxicillin", "Ceftriaxone"]
     pubchem_results: list[dict] = []
+    pubchem_ok = 0
     for name in compounds:
         q = urllib.parse.quote(name)
         pc_url = f"https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/{q}/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON"
@@ -176,26 +177,44 @@ def main() -> None:
             raw = fetch_bytes(pc_url)
             parsed = json.loads(raw)
             pubchem_results.append({"query_name": name, "url": pc_url, "data": parsed})
+            pubchem_ok += 1
         except Exception as exc:
             pubchem_results.append({"query_name": name, "url": pc_url, "error": str(exc)})
-    pc_bytes = json.dumps(pubchem_results, indent=2).encode("utf-8")
-    pc_path, pc_digest = save_artifact(REF_DIR, "pubchem_p0_materials.json", pc_bytes)
-    record_entry(
-        entries,
-        "pubchem_p0_materials",
-        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/",
-        "US Public Domain (NCBI PubChem)",
-        pc_path,
-        pc_digest,
-        "downloaded",
-        "Chemical reference properties for the 5 P0 sample materials.",
-        len(pubchem_results),
-    )
-    print(f"[OK] PubChem: {len(pubchem_results)} queries")
+    if pubchem_ok == 0:
+        record_entry(
+            entries,
+            "pubchem_p0_materials",
+            "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/",
+            "US Public Domain (NCBI PubChem)",
+            None,
+            None,
+            "failed",
+            f"All {len(compounds)} PubChem queries failed.",
+            0,
+        )
+        print("[FAIL] PubChem: all queries failed")
+    else:
+        pc_status = "downloaded" if pubchem_ok == len(compounds) else "partial"
+        pc_bytes = json.dumps(pubchem_results, indent=2).encode("utf-8")
+        pc_path, pc_digest = save_artifact(REF_DIR, "pubchem_p0_materials.json", pc_bytes)
+        record_entry(
+            entries,
+            "pubchem_p0_materials",
+            "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/",
+            "US Public Domain (NCBI PubChem)",
+            pc_path,
+            pc_digest,
+            pc_status,
+            f"Chemical reference properties for P0 sample materials ({pubchem_ok}/{len(compounds)} succeeded).",
+            pubchem_ok,
+        )
+        print(f"[{pc_status.upper()}] PubChem: {pubchem_ok}/{len(compounds)} queries succeeded")
 
     # 5. FDA GSRS / UNII public substance API sample for active ingredients
+    gsrs_terms = ["ACETAMINOPHEN", "AMOXICILLIN", "CEFTRIAXONE"]
     gsrs_results: list[dict] = []
-    for term in ["ACETAMINOPHEN", "AMOXICILLIN", "CEFTRIAXONE"]:
+    gsrs_ok = 0
+    for term in gsrs_terms:
         gsrs_url = f"https://gsrs.ncats.nih.gov/api/v1/substances/search?q={urllib.parse.quote(term)}&top=3"
         try:
             raw = fetch_bytes(gsrs_url)
@@ -210,22 +229,38 @@ def main() -> None:
                 for s in parsed.get("content", [])
             ]
             gsrs_results.append({"query": term, "url": gsrs_url, "matches": trimmed})
+            gsrs_ok += 1
         except Exception as exc:
             gsrs_results.append({"query": term, "url": gsrs_url, "error": str(exc)})
-    gsrs_bytes = json.dumps(gsrs_results, indent=2).encode("utf-8")
-    gsrs_path, gsrs_digest = save_artifact(REF_DIR, "fda_gsrs_unii_sample.json", gsrs_bytes)
-    record_entry(
-        entries,
-        "fda_gsrs_unii",
-        "https://gsrs.ncats.nih.gov/api/v1/substances/search",
-        "US Public Domain (FDA/NCATS GSRS)",
-        gsrs_path,
-        gsrs_digest,
-        "downloaded",
-        "UNII substance identifiers for sample active pharmaceutical ingredients.",
-        len(gsrs_results),
-    )
-    print(f"[OK] FDA GSRS/UNII: {len(gsrs_results)} queries")
+    if gsrs_ok == 0:
+        record_entry(
+            entries,
+            "fda_gsrs_unii",
+            "https://gsrs.ncats.nih.gov/api/v1/substances/search",
+            "US Public Domain (FDA/NCATS GSRS)",
+            None,
+            None,
+            "failed",
+            f"All {len(gsrs_terms)} FDA GSRS/UNII queries failed.",
+            0,
+        )
+        print("[FAIL] FDA GSRS/UNII: all queries failed")
+    else:
+        gsrs_status = "downloaded" if gsrs_ok == len(gsrs_terms) else "partial"
+        gsrs_bytes = json.dumps(gsrs_results, indent=2).encode("utf-8")
+        gsrs_path, gsrs_digest = save_artifact(REF_DIR, "fda_gsrs_unii_sample.json", gsrs_bytes)
+        record_entry(
+            entries,
+            "fda_gsrs_unii",
+            "https://gsrs.ncats.nih.gov/api/v1/substances/search",
+            "US Public Domain (FDA/NCATS GSRS)",
+            gsrs_path,
+            gsrs_digest,
+            gsrs_status,
+            f"UNII substance identifiers for sample active pharmaceutical ingredients ({gsrs_ok}/{len(gsrs_terms)} succeeded).",
+            gsrs_ok,
+        )
+        print(f"[{gsrs_status.upper()}] FDA GSRS/UNII: {gsrs_ok}/{len(gsrs_terms)} queries succeeded")
 
     # 6. WHO Medical Product Alerts index snapshot
     who_url = "https://www.who.int/teams/regulation-prequalification/incidents-and-SF/full-list-of-who-medical-product-alerts"

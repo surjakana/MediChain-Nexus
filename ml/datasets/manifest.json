@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T11:53:14.378589+00:00",
+  "generated_at": "2026-12-28T12:42:32.622269+00:00",
   "scope": "Member 1 (Member A) lightweight reference datasets",
   "sources": [
     {
       "source_id": "openfda_ndc",
       "url": "https://api.fda.gov/drug/ndc.json?limit=100",
-      "retrieval_date": "2026-12-28T11:52:51.517914+00:00",
+      "retrieval_date": "2026-12-28T12:42:10.108450+00:00",
       "licence": "CC0 / US Public Domain (openFDA)",
       "original_file": "reference/openfda_ndc_sample_100.json",
       "sha256": "cdbb01c2a07033a225dbf9419fccce867c7caf350d113d98ffc11a218293af1f",
@@ -17,7 +17,7 @@
     {
       "source_id": "openfda_recalls",
       "url": "https://api.fda.gov/drug/enforcement.json?limit=50",
-      "retrieval_date": "2026-12-28T11:52:54.164229+00:00",
+      "retrieval_date": "2026-12-28T12:42:12.069475+00:00",
       "licence": "CC0 / US Public Domain (openFDA)",
       "original_file": "reference/openfda_recalls_sample_50.json",
       "sha256": "a441582b467007a1da75f7a3d903a15e73b9e01a32a04b4c0d322a85e71734d5",
@@ -29,7 +29,7 @@
     {
       "source_id": "dailymed_spl_index",
       "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?pagesize=10&page=1",
-      "retrieval_date": "2026-12-28T11:52:55.878930+00:00",
+      "retrieval_date": "2026-12-28T12:42:13.641641+00:00",
       "licence": "US Public Domain (NLM DailyMed)",
       "original_file": "reference/dailymed_spl_index_10.json",
       "sha256": "c3c032f713baee6c027f51690bf2143276137113c8608502fac67a2faeb905c7",
@@ -41,7 +41,7 @@
     {
       "source_id": "dailymed_spl_0a9c200c-bfc0-4708-981d-c3e51be7e20a",
       "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/0a9c200c-bfc0-4708-981d-c3e51be7e20a.xml",
-      "retrieval_date": "2026-12-28T11:52:57.968425+00:00",
+      "retrieval_date": "2026-12-28T12:42:16.059248+00:00",
       "licence": "US Public Domain (NLM DailyMed)",
       "original_file": "reference/dailymed_spls/0a9c200c-bfc0-4708-981d-c3e51be7e20a.xml",
       "sha256": "bbb64862ea8e0dfc447944a135b0373b864ea944f57bf5b5e69bd195d1c37985",
@@ -53,7 +53,7 @@
     {
       "source_id": "dailymed_spl_18468a1e-d87e-4586-809a-460d2dd1ee52",
       "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/18468a1e-d87e-4586-809a-460d2dd1ee52.xml",
-      "retrieval_date": "2026-12-28T11:52:59.301889+00:00",
+      "retrieval_date": "2026-12-28T12:42:17.432846+00:00",
       "licence": "US Public Domain (NLM DailyMed)",
       "original_file": "reference/dailymed_spls/18468a1e-d87e-4586-809a-460d2dd1ee52.xml",
       "sha256": "84f2004ec56eb0a6e71b01c3c17fe6a8ac19d49eef8e6012399730dc760d4d15",
@@ -65,7 +65,7 @@
     {
       "source_id": "dailymed_spl_18bc33d9-ba3c-401b-a8cb-f4c773c1a010",
       "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls/18bc33d9-ba3c-401b-a8cb-f4c773c1a010.xml",
-      "retrieval_date": "2026-12-28T11:53:00.339697+00:00",
+      "retrieval_date": "2026-12-28T12:42:18.578971+00:00",
       "licence": "US Public Domain (NLM DailyMed)",
       "original_file": "reference/dailymed_spls/18bc33d9-ba3c-401b-a8cb-f4c773c1a010.xml",
       "sha256": "ae2299bd796a0a5a8167330af94c4c036cd738ac80888d492917552ba506bb87",
@@ -77,34 +77,34 @@
     {
       "source_id": "pubchem_p0_materials",
       "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/",
-      "retrieval_date": "2026-12-28T11:53:06.176968+00:00",
+      "retrieval_date": "2026-12-28T12:42:23.793003+00:00",
       "licence": "US Public Domain (NCBI PubChem)",
       "original_file": "reference/pubchem_p0_materials.json",
       "sha256": "7ab913ac4c729598bcb2fd74fb1c60af95fd5b70cd09633d1348222e683818f5",
-      "record_count": 5,
-      "status": "downloaded",
+      "record_count": 4,
+      "status": "partial",
       "transformation_code": "ml/datasets/fetch_member1_datasets.py",
-      "notes": "Chemical reference properties for the 5 P0 sample materials."
+      "notes": "Chemical reference properties for P0 sample materials (4/5 succeeded)."
     },
     {
       "source_id": "fda_gsrs_unii",
       "url": "https://gsrs.ncats.nih.gov/api/v1/substances/search",
-      "retrieval_date": "2026-12-28T11:53:12.611146+00:00",
+      "retrieval_date": "2026-12-28T12:42:30.679524+00:00",
       "licence": "US Public Domain (FDA/NCATS GSRS)",
       "original_file": "reference/fda_gsrs_unii_sample.json",
       "sha256": "0f9cea0989c7c0407fda4b4679ccc2d673ed716446525c764ca85c2cd903f1e9",
       "record_count": 3,
       "status": "downloaded",
       "transformation_code": "ml/datasets/fetch_member1_datasets.py",
-      "notes": "UNII substance identifiers for sample active pharmaceutical ingredients."
+      "notes": "UNII substance identifiers for sample active pharmaceutical ingredients (3/3 succeeded)."
     },
     {
       "source_id": "who_medical_product_alerts",
       "url": "https://www.who.int/teams/regulation-prequalification/incidents-and-SF/full-list-of-who-medical-product-alerts",
-      "retrieval_date": "2026-12-28T11:53:13.041753+00:00",
+      "retrieval_date": "2026-12-28T12:42:31.073494+00:00",
       "licence": "WHO Terms of Use (Public Reference)",
       "original_file": "raw/who_medical_product_alerts.html",
-      "sha256": "8587c7df7e6dd447ea1ca536c4e0dc4ae8a8a9f15ef327a002dbbddefb81dfc1",
+      "sha256": "7fc62ecf8fe54dc7d85aee8f8d3a401d88b1fa0cbbc89232b92c80aadef6a5dd",
       "record_count": null,
       "status": "downloaded",
       "transformation_code": "ml/datasets/fetch_member1_datasets.py",
@@ -113,7 +113,7 @@
     {
       "source_id": "cdsco_latest_alerts",
       "url": "https://cdsco.gov.in/opencms/opencms/en/Latest-Alerts",
-      "retrieval_date": "2026-12-28T11:53:13.801795+00:00",
+      "retrieval_date": "2026-12-28T12:42:31.930986+00:00",
       "licence": "Government of India / CDSCO Public Portal",
       "original_file": "raw/cdsco_latest_alerts.html",
       "sha256": "33fa9bebb1d13d4327f813bf77582d68d8cb2e522b65ea0e0bde4f824e61af34",
@@ -125,7 +125,7 @@
     {
       "source_id": "cdsco_pdf_1",
       "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/SLA-List-6.pdf",
-      "retrieval_date": "2026-12-28T11:53:14.376525+00:00",
+      "retrieval_date": "2026-12-28T12:42:32.622269+00:00",
       "licence": "Government of India / CDSCO Public Portal",
       "original_file": "raw/cdsco_pdfs/SLA-List-6.pdf",
       "sha256": "b20a85a93dfaa84b6b06cf059ce7fa9b6cc9abfe0c8c1613874b35058a050a8c",

@@ -7,11 +7,11 @@ setup:
 	docker --version
 
 dev:
-	docker compose -f infra/docker-compose.yml up -d
+	docker compose --env-file .env -f infra/docker-compose.yml up -d
 	@echo "Infrastructure services (PostgreSQL, Redis, MinIO) started."
 
 down:
-	docker compose -f infra/docker-compose.yml down
+	docker compose --env-file .env -f infra/docker-compose.yml down
 
 mock:
 	@echo "Mock API server will be wired in P1 (make mock)."

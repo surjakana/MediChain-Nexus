@@ -1,8 +1,8 @@
 # Validation Rules and Screen Mapping (`docs/VALIDATION_RULES.md`)
 
-Every validation rule below is **enforced by the FastAPI backend** (returning the standard error envelope) and surfaced clearly in the frontend portal.
+These are the validation rules the FastAPI backend must enforce (returning the standard error envelope) and the frontend portal must surface clearly.
 
-| Code | HTTP | Rule Description | Enforced In | Screen Where Error Is Shown |
+| Code | HTTP | Rule Description | Target Module | Screen Where Error Is Shown |
 |---|---|---|---|---|
 | `TENANT_ACCESS_DENIED` | 403 | Caller attempted to read/write a record belonging to another `tenant_id` | All modules (`tenant_context`) | Global Error Banner / Access Denied page |
 | `FORBIDDEN_ROLE` | 403 | Caller lacks the required RBAC permission for the action | Permission decorator | Current Portal Action Modal / Banner |

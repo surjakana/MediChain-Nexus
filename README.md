@@ -48,7 +48,7 @@ medichain-nexus/
 2. Copy `.env.example` to `.env` (never commit `.env`).
 3. Start infrastructure services (`postgres`, `redis`, `minio`) via Docker Compose:
    ```powershell
-   docker compose -f infra/docker-compose.yml up -d
+   docker compose --env-file .env -f infra/docker-compose.yml up -d
    ```
    *(If GNU `make` is installed, you can also run `make dev`, `make test`, `make lint`, `make seed`.)*
 
