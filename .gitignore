@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Node / Frontend / Hardhat
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+contracts/artifacts/
+contracts/cache/
+contracts/typechain-types/
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Large / Raw Datasets (downloaded via scripts, tracked via manifest)
+ml/datasets/raw/
+*.zip
+*.tar.gz
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/*.log
