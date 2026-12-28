@@ -1,0 +1,5728 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-12-25",
+    "results": {
+      "skip": 0,
+      "limit": 100,
+      "total": 139076
+    }
+  },
+  "results": [
+    {
+      "product_ndc": "76420-621",
+      "generic_name": "Lansoprazole",
+      "labeler_name": "Asclemed USA, Inc.",
+      "brand_name": "Lansoprazole",
+      "active_ingredients": [
+        {
+          "name": "LANSOPRAZOLE",
+          "strength": "30 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "76420-621-30",
+          "description": "30 CAPSULE, DELAYED RELEASE in 1 BOTTLE (76420-621-30)",
+          "marketing_start_date": "20260324",
+          "sample": false
+        },
+        {
+          "package_ndc": "76420-621-60",
+          "description": "60 CAPSULE, DELAYED RELEASE in 1 BOTTLE (76420-621-60)",
+          "marketing_start_date": "20260324",
+          "sample": false
+        },
+        {
+          "package_ndc": "76420-621-90",
+          "description": "90 CAPSULE, DELAYED RELEASE in 1 BOTTLE (76420-621-90)",
+          "marketing_start_date": "20231005",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Asclemed USA, Inc."
+        ],
+        "rxcui": [
+          "311277"
+        ],
+        "spl_set_id": [
+          "71be1129-8562-476e-9d9b-99a21cbf52ec"
+        ],
+        "nui": [
+          "N0000175525",
+          "N0000000147",
+          "N0000009724"
+        ],
+        "pharm_class_epc": [
+          "Proton Pump Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Proton Pump Inhibitors [MoA]"
+        ],
+        "pharm_class_pe": [
+          "Inhibition Gastric Acid Secretion [PE]"
+        ],
+        "unii": [
+          "0K5C5T2QPG"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "CAPSULE, DELAYED RELEASE",
+      "spl_id": "4dc7e065-4484-831d-e063-6294a90aaedc",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20190120",
+      "product_id": "76420-621_4dc7e065-4484-831d-e063-6294a90aaedc",
+      "application_number": "ANDA207394",
+      "brand_name_base": "Lansoprazole",
+      "pharm_class": [
+        "Inhibition Gastric Acid Secretion [PE]",
+        "Proton Pump Inhibitor [EPC]",
+        "Proton Pump Inhibitors [MoA]"
+      ]
+    },
+    {
+      "product_ndc": "76420-917",
+      "generic_name": "Ondansetron Hydrochloride",
+      "labeler_name": "Asclemed USA, Inc.",
+      "brand_name": "Ondansetron Hydrochloride",
+      "active_ingredients": [
+        {
+          "name": "ONDANSETRON HYDROCHLORIDE",
+          "strength": "24 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "76420-917-01",
+          "description": "1 BLISTER PACK in 1 CARTON (76420-917-01)  / 1 TABLET, FILM COATED in 1 BLISTER PACK",
+          "marketing_start_date": "20250128",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Asclemed USA, Inc."
+        ],
+        "rxcui": [
+          "198052",
+          "312084",
+          "312086"
+        ],
+        "spl_set_id": [
+          "65b0b2e2-37fd-4d08-9674-954d62bb531a"
+        ],
+        "unii": [
+          "NMH84OZK2B"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "TABLET, FILM COATED",
+      "spl_id": "2cbe06c2-92c4-f72d-e063-6294a90aede8",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20070731",
+      "product_id": "76420-917_2cbe06c2-92c4-f72d-e063-6294a90aede8",
+      "application_number": "ANDA078539",
+      "brand_name_base": "Ondansetron Hydrochloride",
+      "pharm_class": [
+        "Serotonin 3 Receptor Antagonists [MoA]",
+        "Serotonin-3 Receptor Antagonist [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "76557-012",
+      "generic_name": "DISHWASHING DETERGENT JUNIPER FOREST",
+      "labeler_name": "KYNC DESIGN LLC",
+      "brand_name": "JuniperCleanDishSoap Juniper",
+      "active_ingredients": [
+        {
+          "name": "CHLOROXYLENOL",
+          "strength": ".2 g/100g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "76557-012-01",
+          "description": "750 g in 1 BOTTLE, PLASTIC (76557-012-01)",
+          "marketing_start_date": "20231230",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "KYNC DESIGN LLC"
+        ],
+        "spl_set_id": [
+          "0bde43db-e36c-b462-e063-6294a90a40c3"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0376557003918",
+          "0376557004014"
+        ],
+        "unii": [
+          "0F32U78V2Q"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LIQUID",
+      "spl_id": "6236e6bc-3b5c-06f7-e063-6394a90a63f0",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "CUTANEOUS",
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20231230",
+      "product_id": "76557-012_6236e6bc-3b5c-06f7-e063-6394a90a63f0",
+      "application_number": "505G(a)(3)",
+      "brand_name_base": "JuniperCleanDishSoap Juniper"
+    },
+    {
+      "product_ndc": "77771-158",
+      "generic_name": "Celecoxib",
+      "labeler_name": "Radha Pharmaceuticals, Inc.",
+      "brand_name": "Celecoxib",
+      "active_ingredients": [
+        {
+          "name": "CELECOXIB",
+          "strength": "200 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "77771-158-01",
+          "description": "100 CAPSULE in 1 BOTTLE (77771-158-01)",
+          "marketing_start_date": "20210415",
+          "sample": false
+        },
+        {
+          "package_ndc": "77771-158-05",
+          "description": "500 CAPSULE in 1 BOTTLE (77771-158-05)",
+          "marketing_start_date": "20210415",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Radha Pharmaceuticals, Inc."
+        ],
+        "rxcui": [
+          "205322",
+          "205323",
+          "349514",
+          "686379"
+        ],
+        "spl_set_id": [
+          "2c86ece8-1cf5-4688-91b1-8aef5d60b7e4"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0377771159603",
+          "0377771157012",
+          "0377771156602",
+          "0377771157050",
+          "0377771158019"
+        ],
+        "nui": [
+          "N0000000160",
+          "M0001335",
+          "N0000175722"
+        ],
+        "pharm_class_moa": [
+          "Cyclooxygenase Inhibitors [MoA]"
+        ],
+        "pharm_class_cs": [
+          "Anti-Inflammatory Agents, Non-Steroidal [CS]"
+        ],
+        "pharm_class_epc": [
+          "Nonsteroidal Anti-inflammatory Drug [EPC]"
+        ],
+        "unii": [
+          "JCX84Q7J1L"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "CAPSULE",
+      "spl_id": "72269bc0-868d-4241-adce-05ef91aefb3a",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20210415",
+      "product_id": "77771-158_72269bc0-868d-4241-adce-05ef91aefb3a",
+      "application_number": "ANDA205129",
+      "brand_name_base": "Celecoxib",
+      "pharm_class": [
+        "Anti-Inflammatory Agents",
+        "Non-Steroidal [CS]",
+        "Cyclooxygenase Inhibitors [MoA]",
+        "Nonsteroidal Anti-inflammatory Drug [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "75936-306",
+      "generic_name": "Avobenzone, Homosalate, Octisalate, Octocrylene",
+      "labeler_name": "Supergoop, LLC",
+      "brand_name": "Daily Dose Hydra-Ceramide Boost Broad Spectrum Sunscreen SPF 40",
+      "active_ingredients": [
+        {
+          "name": "AVOBENZONE",
+          "strength": "2 g/100mL"
+        },
+        {
+          "name": "HOMOSALATE",
+          "strength": "9 g/100mL"
+        },
+        {
+          "name": "OCTOCRYLENE",
+          "strength": "10 g/100mL"
+        },
+        {
+          "name": "OCTISALATE",
+          "strength": "5 g/100mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "75936-306-01",
+          "description": "1.5 mL in 1 PACKET (75936-306-01)",
+          "marketing_start_date": "20210826",
+          "sample": true
+        },
+        {
+          "package_ndc": "75936-306-02",
+          "description": "5 mL in 1 BOTTLE (75936-306-02)",
+          "marketing_start_date": "20210826",
+          "sample": true
+        },
+        {
+          "package_ndc": "75936-306-03",
+          "description": "30 mL in 1 BOTTLE (75936-306-03)",
+          "marketing_start_date": "20210826",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Supergoop, LLC"
+        ],
+        "spl_set_id": [
+          "ca5520a1-4c43-cb32-e053-2a95a90a97f5"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "G63QQF2NOX",
+          "V06SV4M95S",
+          "5A68WGF6WM",
+          "4X49Y0596W"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "OIL",
+      "spl_id": "47fbec0a-e06f-4815-e063-6394a90aa104",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20210826",
+      "product_id": "75936-306_47fbec0a-e06f-4815-e063-6394a90aa104",
+      "application_number": "M020",
+      "brand_name_base": "Daily Dose Hydra-Ceramide Boost Broad Spectrum Sunscreen SPF 40"
+    },
+    {
+      "product_ndc": "76162-024",
+      "generic_name": "Honey Lemon Menthol",
+      "labeler_name": "Topco Associates LLC",
+      "brand_name": "Honey Lemon Menthol Cough Drops",
+      "active_ingredients": [
+        {
+          "name": "MENTHOL",
+          "strength": "7.5 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "76162-024-01",
+          "description": "30 PASTILLE in 1 BAG (76162-024-01)",
+          "marketing_start_date": "20230608",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Topco Associates LLC"
+        ],
+        "rxcui": [
+          "1250189"
+        ],
+        "spl_set_id": [
+          "f5be283b-524d-26af-e053-2995a90a3972"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0036800054363"
+        ],
+        "unii": [
+          "L7T10EIP3A"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "PASTILLE",
+      "spl_id": "23e6fb6c-0b9f-3900-e063-6394a90a5fe6",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20230608",
+      "product_id": "76162-024_23e6fb6c-0b9f-3900-e063-6394a90a5fe6",
+      "application_number": "M012",
+      "brand_name_base": "Honey Lemon Menthol Cough Drops"
+    },
+    {
+      "product_ndc": "76281-522",
+      "generic_name": "Diphenhydramine HCI",
+      "labeler_name": "AptaPharma Inc.",
+      "brand_name": "Nighttime Sleep-Aid Non-Habit Forming",
+      "brand_name_suffix": "Non-Habit Forming",
+      "active_ingredients": [
+        {
+          "name": "DIPHENHYDRAMINE HYDROCHLORIDE",
+          "strength": "50 mg/30mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "76281-522-24",
+          "description": "118 mL in 1 BOTTLE (76281-522-24)",
+          "marketing_start_date": "20180101",
+          "sample": false
+        },
+        {
+          "package_ndc": "76281-522-25",
+          "description": "177 mL in 1 BOTTLE (76281-522-25)",
+          "marketing_start_date": "20180101",
+          "sample": false
+        },
+        {
+          "package_ndc": "76281-522-28",
+          "description": "354 mL in 1 BOTTLE (76281-522-28)",
+          "marketing_start_date": "20180101",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "AptaPharma Inc."
+        ],
+        "rxcui": [
+          "1248354"
+        ],
+        "spl_set_id": [
+          "ed0ba7aa-e794-43da-b576-6b9945bf7477"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0376281522242",
+          "0376281522259"
+        ],
+        "unii": [
+          "TC2D6JAD40"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LIQUID",
+      "spl_id": "f1654da1-64f7-4c2b-9201-3a7af430ba37",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20180101",
+      "product_id": "76281-522_f1654da1-64f7-4c2b-9201-3a7af430ba37",
+      "application_number": "M017",
+      "brand_name_base": "Nighttime Sleep-Aid",
+      "pharm_class": [
+        "Histamine H1 Receptor Antagonists [MoA]",
+        "Histamine-1 Receptor Antagonist [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "76329-3013",
+      "generic_name": "Lidocaine Hydrochloride",
+      "labeler_name": "International Medication Systems, Limited",
+      "brand_name": "Lidocaine Hydrochloride",
+      "active_ingredients": [
+        {
+          "name": "LIDOCAINE HYDROCHLORIDE",
+          "strength": "20 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "76329-3013-5",
+          "description": "25 VIAL, SINGLE-USE in 1 BOX (76329-3013-5)  / 10 mL in 1 VIAL, SINGLE-USE",
+          "marketing_start_date": "19790807",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "International Medication Systems, Limited"
+        ],
+        "rxcui": [
+          "1011852"
+        ],
+        "spl_set_id": [
+          "0cbc37d3-c2d6-4747-9834-7c23b38fcc20"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "V13007Z41A"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "JELLY",
+      "spl_id": "483019ba-e338-42f2-82da-2401e40e417c",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "19790807",
+      "product_id": "76329-3013_483019ba-e338-42f2-82da-2401e40e417c",
+      "application_number": "ANDA086283",
+      "brand_name_base": "Lidocaine Hydrochloride",
+      "pharm_class": [
+        "Amide Local Anesthetic [EPC]",
+        "Amides [CS]",
+        "Antiarrhythmic [EPC]",
+        "Local Anesthesia [PE]"
+      ]
+    },
+    {
+      "product_ndc": "76354-667",
+      "generic_name": "Zinc Oxide",
+      "labeler_name": "e.l.f. Cosmetics, Inc.",
+      "brand_name": "Halo Glow Skin Tint SPF50 -84521",
+      "active_ingredients": [
+        {
+          "name": "ZINC OXIDE",
+          "strength": "120 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "76354-667-01",
+          "description": "1 TUBE in 1 CARTON (76354-667-01)  / 30 mL in 1 TUBE",
+          "marketing_start_date": "20250505",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "e.l.f. Cosmetics, Inc."
+        ],
+        "spl_set_id": [
+          "31329426-d952-ee5d-e063-6294a90a55f4"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "SOI2LOH54Z"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LOTION",
+      "spl_id": "31351ee2-8ddb-1083-e063-6394a90a844a",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20250505",
+      "product_id": "76354-667_31351ee2-8ddb-1083-e063-6394a90a844a",
+      "application_number": "M020",
+      "brand_name_base": "Halo Glow Skin Tint SPF50 -84521"
+    },
+    {
+      "product_ndc": "76420-227",
+      "generic_name": "Esomeprazole magnesium delayed release capsules",
+      "labeler_name": "Asclemed USA, Inc.",
+      "brand_name": "Esomeprazole magnesium",
+      "active_ingredients": [
+        {
+          "name": "ESOMEPRAZOLE MAGNESIUM",
+          "strength": "40 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "76420-227-30",
+          "description": "30 CAPSULE, COATED PELLETS in 1 BOTTLE (76420-227-30)",
+          "marketing_start_date": "20220727",
+          "sample": false
+        },
+        {
+          "package_ndc": "76420-227-60",
+          "description": "60 CAPSULE, COATED PELLETS in 1 BOTTLE (76420-227-60)",
+          "marketing_start_date": "20220727",
+          "sample": false
+        },
+        {
+          "package_ndc": "76420-227-90",
+          "description": "90 CAPSULE, COATED PELLETS in 1 BOTTLE (76420-227-90)",
+          "marketing_start_date": "20220727",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Asclemed USA, Inc."
+        ],
+        "rxcui": [
+          "606726",
+          "606730"
+        ],
+        "spl_set_id": [
+          "85a963c1-9c13-4eb7-826b-08d5a991fe28"
+        ],
+        "unii": [
+          "R6DXU4WAY9"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "CAPSULE, COATED PELLETS",
+      "spl_id": "23b36bd4-0dbd-366a-e063-6294a90a1565",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20210227",
+      "product_id": "76420-227_23b36bd4-0dbd-366a-e063-6294a90a1565",
+      "application_number": "ANDA210559",
+      "brand_name_base": "Esomeprazole magnesium",
+      "pharm_class": [
+        "Cytochrome P450 2C19 Inhibitors [MoA]",
+        "Proton Pump Inhibitor [EPC]",
+        "Proton Pump Inhibitors [MoA]"
+      ]
+    },
+    {
+      "product_ndc": "82699-002",
+      "generic_name": "Right Guard Sport Antiperspirant Powder Dry",
+      "labeler_name": "Thriving Brands LLC",
+      "brand_name": "Right Guard Sport Antiperspirant Powder Dry",
+      "active_ingredients": [
+        {
+          "name": "ALUMINUM CHLOROHYDRATE",
+          "strength": "20 g/100g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "82699-002-01",
+          "description": "170 g in 1 CANISTER (82699-002-01)",
+          "marketing_start_date": "20221212",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Thriving Brands LLC"
+        ],
+        "spl_set_id": [
+          "ef5a0215-c94f-60d4-e053-2995a90ace04"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0850042203064"
+        ],
+        "unii": [
+          "HPN8MZW13M"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "AEROSOL, SPRAY",
+      "spl_id": "4978ecde-fa38-b3fe-e063-6294a90aeedb",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20221212",
+      "product_id": "82699-002_4978ecde-fa38-b3fe-e063-6294a90aeedb",
+      "application_number": "M019",
+      "brand_name_base": "Right Guard Sport Antiperspirant Powder Dry"
+    },
+    {
+      "product_ndc": "82046-641",
+      "generic_name": "Avobenzone, Octisalate and Octocrylene",
+      "labeler_name": "L'Oreal USA Products Inc",
+      "brand_name": "Lancome Paris Renergie Lift MultiAction Sunscreen Broad Spectrum SPF 15 Firming AntiWrinkle",
+      "active_ingredients": [
+        {
+          "name": "AVOBENZONE",
+          "strength": "30 mg/mL"
+        },
+        {
+          "name": "OCTISALATE",
+          "strength": "50 mg/mL"
+        },
+        {
+          "name": "OCTOCRYLENE",
+          "strength": "70 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "82046-641-01",
+          "description": "1 JAR in 1 CARTON (82046-641-01)  / 50 mL in 1 JAR",
+          "marketing_start_date": "20260527",
+          "sample": false
+        },
+        {
+          "package_ndc": "82046-641-02",
+          "description": "1 JAR in 1 CARTON (82046-641-02)  / 75 mL in 1 JAR",
+          "marketing_start_date": "20260527",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "L'Oreal USA Products Inc"
+        ],
+        "spl_set_id": [
+          "2b634b3f-0d2b-4ae4-b302-9befb14a90df"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "G63QQF2NOX",
+          "4X49Y0596W",
+          "5A68WGF6WM"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "CREAM",
+      "spl_id": "52ce2feb-555a-1989-e063-6294a90a5b3d",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20260527",
+      "product_id": "82046-641_52ce2feb-555a-1989-e063-6294a90a5b3d",
+      "application_number": "M020",
+      "brand_name_base": "Lancome Paris Renergie Lift MultiAction Sunscreen Broad Spectrum SPF 15 Firming AntiWrinkle"
+    },
+    {
+      "product_ndc": "82194-510",
+      "generic_name": "VYJUVEK",
+      "labeler_name": "Krystal Biotech, Inc.",
+      "brand_name": "VYJUVEK",
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "82194-510-02",
+          "description": "1 KIT in 1 CARTON (82194-510-02)  *  1 mL in 1 VIAL (82194-501-01)  *  1.5 mL in 1 VIAL (82194-001-01)",
+          "marketing_start_date": "20230519",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Krystal Biotech, Inc."
+        ],
+        "rxcui": [
+          "2637762",
+          "2637767"
+        ],
+        "spl_set_id": [
+          "fe207c8c-04b4-4fdf-87cf-6dbc7eb6e9c2"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0382194510023"
+        ]
+      },
+      "marketing_category": "BLA",
+      "dosage_form": "KIT",
+      "spl_id": "fe57e75f-195f-4766-8786-50e4d592cd3b",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "marketing_start_date": "20230519",
+      "product_id": "82194-510_fe57e75f-195f-4766-8786-50e4d592cd3b",
+      "application_number": "BLA125774",
+      "brand_name_base": "VYJUVEK"
+    },
+    {
+      "product_ndc": "82442-014",
+      "generic_name": "SALICYLIC ACID",
+      "labeler_name": "TARGET CORPORATION",
+      "brand_name": "Target Up and Up Salicylic Acid Acne Wash",
+      "active_ingredients": [
+        {
+          "name": "SALICYLIC ACID",
+          "strength": "20 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "82442-014-87",
+          "description": "236.5 mL in 1 BOTTLE (82442-014-87)",
+          "marketing_start_date": "20240930",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "TARGET CORPORATION"
+        ],
+        "rxcui": [
+          "562600"
+        ],
+        "spl_set_id": [
+          "235aa04e-746f-d66a-e063-6394a90a1144"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0371661820499"
+        ],
+        "unii": [
+          "O414PZ4LPZ"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LIQUID",
+      "spl_id": "235abbf3-2cdd-98e6-e063-6394a90af920",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20240930",
+      "product_id": "82442-014_235abbf3-2cdd-98e6-e063-6394a90af920",
+      "application_number": "M006",
+      "brand_name_base": "Target Up and Up Salicylic Acid Acne Wash"
+    },
+    {
+      "product_ndc": "82568-0028",
+      "generic_name": "BISACODYL",
+      "labeler_name": "AARNA USA INC.",
+      "brand_name": "BISACODYL",
+      "active_ingredients": [
+        {
+          "name": "BISACODYL",
+          "strength": "10 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "82568-0028-2",
+          "description": "12 BLISTER PACK in 1 BOX (82568-0028-2)  / 1 SUPPOSITORY in 1 BLISTER PACK",
+          "marketing_start_date": "20260421",
+          "sample": false
+        },
+        {
+          "package_ndc": "82568-0028-5",
+          "description": "50 BLISTER PACK in 1 BOX (82568-0028-5)  / 1 SUPPOSITORY in 1 BLISTER PACK",
+          "marketing_start_date": "20260421",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "AARNA USA INC."
+        ],
+        "rxcui": [
+          "198509"
+        ],
+        "spl_set_id": [
+          "50109967-69af-5fc5-e063-6394a90a8751"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0382568002826"
+        ],
+        "nui": [
+          "N0000009371",
+          "N0000175812",
+          "N0000009871"
+        ],
+        "pharm_class_pe": [
+          "Increased Large Intestinal Motility [PE]",
+          "Stimulation Large Intestine Fluid/Electrolyte Secretion [PE]"
+        ],
+        "pharm_class_epc": [
+          "Stimulant Laxative [EPC]"
+        ],
+        "unii": [
+          "10X0709Y6I"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "SUPPOSITORY",
+      "spl_id": "50109967-69b0-5fc5-e063-6394a90a8751",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "RECTAL"
+      ],
+      "marketing_start_date": "20260421",
+      "product_id": "82568-0028_50109967-69b0-5fc5-e063-6394a90a8751",
+      "application_number": "M007",
+      "brand_name_base": "BISACODYL",
+      "pharm_class": [
+        "Increased Large Intestinal Motility [PE]",
+        "Stimulant Laxative [EPC]",
+        "Stimulation Large Intestine Fluid/Electrolyte Secretion [PE]"
+      ]
+    },
+    {
+      "product_ndc": "79903-222",
+      "generic_name": "minoxidil",
+      "labeler_name": "WALMART INC.",
+      "brand_name": "equate hair regrowth treatment",
+      "active_ingredients": [
+        {
+          "name": "MINOXIDIL",
+          "strength": "5 g/100mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "79903-222-01",
+          "description": "1 BOTTLE in 1 CARTON (79903-222-01)  / 60 mL in 1 BOTTLE",
+          "marketing_start_date": "20240301",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "WALMART INC."
+        ],
+        "rxcui": [
+          "311724"
+        ],
+        "spl_set_id": [
+          "d57919c3-c6e1-4d84-bfa5-d4159d1c6c48"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "nui": [
+          "N0000175379",
+          "N0000175564"
+        ],
+        "pharm_class_pe": [
+          "Arteriolar Vasodilation [PE]"
+        ],
+        "pharm_class_epc": [
+          "Arteriolar Vasodilator [EPC]"
+        ],
+        "unii": [
+          "5965120SH1"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "SOLUTION",
+      "spl_id": "a5189609-ad48-454f-9a5b-d007918d2c25",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20240301",
+      "product_id": "79903-222_a5189609-ad48-454f-9a5b-d007918d2c25",
+      "application_number": "ANDA075598",
+      "brand_name_base": "equate hair regrowth treatment",
+      "pharm_class": [
+        "Arteriolar Vasodilation [PE]",
+        "Arteriolar Vasodilator [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "79481-0302",
+      "generic_name": "acetaminophen",
+      "labeler_name": "Meijer, Inc.",
+      "brand_name": "PAIN RELIEF",
+      "active_ingredients": [
+        {
+          "name": "ACETAMINOPHEN",
+          "strength": "500 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "79481-0302-1",
+          "description": "1 BOTTLE in 1 CARTON (79481-0302-1)  / 100 TABLET, FILM COATED in 1 BOTTLE",
+          "marketing_start_date": "20240621",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Meijer, Inc."
+        ],
+        "rxcui": [
+          "198440"
+        ],
+        "spl_set_id": [
+          "1319bab8-8f17-44fb-9d91-099b0ba38a8d"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "362O9ITL9D"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "TABLET, FILM COATED",
+      "spl_id": "047c3a4a-e08c-428e-9943-a7da4f2c3f9a",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20240621",
+      "product_id": "79481-0302_047c3a4a-e08c-428e-9943-a7da4f2c3f9a",
+      "application_number": "M013",
+      "brand_name_base": "PAIN RELIEF"
+    },
+    {
+      "product_ndc": "79753-021",
+      "generic_name": "Avobenzone, Homosalate, Octisalate, Octocrylene",
+      "labeler_name": "COOLA, LLC",
+      "brand_name": "COOLA BARE REPUBLIC CLEARSCREEN SPF100",
+      "active_ingredients": [
+        {
+          "name": "HOMOSALATE",
+          "strength": "150 mg/mL"
+        },
+        {
+          "name": "AVOBENZONE",
+          "strength": "30 mg/mL"
+        },
+        {
+          "name": "OCTOCRYLENE",
+          "strength": "100 mg/mL"
+        },
+        {
+          "name": "OCTISALATE",
+          "strength": "50 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "79753-021-01",
+          "description": "59 mL in 1 TUBE (79753-021-01)",
+          "marketing_start_date": "20211021",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20261231",
+      "openfda": {
+        "manufacturer_name": [
+          "COOLA, LLC"
+        ],
+        "spl_set_id": [
+          "f14cf2b8-b110-1210-e053-2995a90a0102"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "V06SV4M95S",
+          "G63QQF2NOX",
+          "5A68WGF6WM",
+          "4X49Y0596W"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LOTION",
+      "spl_id": "46069245-ad40-caf7-e063-6394a90ab0c9",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20211021",
+      "product_id": "79753-021_46069245-ad40-caf7-e063-6394a90ab0c9",
+      "application_number": "M020",
+      "brand_name_base": "COOLA BARE REPUBLIC CLEARSCREEN SPF100"
+    },
+    {
+      "product_ndc": "78768-001",
+      "generic_name": "ALCOHOL",
+      "labeler_name": "CROP BEAUTY GROUP INC.",
+      "brand_name": "BEAUTANIQ BEAUTY HAND SANITIZER",
+      "active_ingredients": [
+        {
+          "name": "ALCOHOL",
+          "strength": ".62 mL/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "78768-001-50",
+          "description": "50 mL in 1 BOTTLE (78768-001-50)",
+          "marketing_start_date": "20200612",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "CROP BEAUTY GROUP INC."
+        ],
+        "rxcui": [
+          "1020364"
+        ],
+        "spl_set_id": [
+          "e410c167-01a2-4908-a9a7-d1c5bdfe8de4"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "5060660641307"
+        ],
+        "unii": [
+          "3K9958V90M"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "SPRAY",
+      "spl_id": "0897ac32-872e-c027-e063-6294a90a3985",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20200612",
+      "product_id": "78768-001_0897ac32-872e-c027-e063-6294a90a3985",
+      "application_number": "505G(a)(3)",
+      "brand_name_base": "BEAUTANIQ BEAUTY HAND SANITIZER"
+    },
+    {
+      "product_ndc": "80004-005",
+      "generic_name": "Arnica Montana",
+      "labeler_name": "VITAMEDICA, INC.",
+      "brand_name": "Arnica Montana 30X HPUS",
+      "brand_name_suffix": "30X HPUS",
+      "active_ingredients": [
+        {
+          "name": "ARNICA MONTANA WHOLE",
+          "strength": "30 [hp_X]/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "80004-005-67",
+          "description": "150 TABLET in 1 BOTTLE (80004-005-67)",
+          "marketing_start_date": "20220314",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "VITAMEDICA, INC."
+        ],
+        "spl_set_id": [
+          "31c5546e-ee55-4cc1-b601-ce27851e47c9"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0681148200660"
+        ],
+        "unii": [
+          "O80TY208ZW"
+        ]
+      },
+      "marketing_category": "UNAPPROVED HOMEOPATHIC",
+      "dosage_form": "TABLET",
+      "spl_id": "971f80c2-1abc-4181-acf9-f8d9c62ffa30",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20220314",
+      "product_id": "80004-005_971f80c2-1abc-4181-acf9-f8d9c62ffa30",
+      "brand_name_base": "Arnica Montana"
+    },
+    {
+      "product_ndc": "80425-0162",
+      "generic_name": "Pantoprazole Sodium",
+      "labeler_name": "Advanced Rx Pharmacy of Tennessee, LLC",
+      "brand_name": "Pantoprazole Sodium DR",
+      "brand_name_suffix": "DR",
+      "active_ingredients": [
+        {
+          "name": "PANTOPRAZOLE SODIUM",
+          "strength": "40 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "80425-0162-1",
+          "description": "30 TABLET, DELAYED RELEASE in 1 BOTTLE (80425-0162-1)",
+          "marketing_start_date": "20140910",
+          "sample": false
+        },
+        {
+          "package_ndc": "80425-0162-2",
+          "description": "60 TABLET, DELAYED RELEASE in 1 BOTTLE (80425-0162-2)",
+          "marketing_start_date": "20140910",
+          "sample": false
+        },
+        {
+          "package_ndc": "80425-0162-3",
+          "description": "90 TABLET, DELAYED RELEASE in 1 BOTTLE (80425-0162-3)",
+          "marketing_start_date": "20140910",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20261231",
+      "openfda": {
+        "manufacturer_name": [
+          "Advanced Rx Pharmacy of Tennessee, LLC"
+        ],
+        "rxcui": [
+          "314200"
+        ],
+        "spl_set_id": [
+          "c89a5396-1d94-c7fa-e053-2995a90a9063"
+        ],
+        "unii": [
+          "6871619Q5X"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "TABLET, DELAYED RELEASE",
+      "spl_id": "2a99a670-af2e-299d-e063-6294a90a05d2",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20140910",
+      "product_id": "80425-0162_2a99a670-af2e-299d-e063-6294a90a05d2",
+      "application_number": "ANDA202882",
+      "brand_name_base": "Pantoprazole Sodium",
+      "pharm_class": [
+        "Proton Pump Inhibitor [EPC]",
+        "Proton Pump Inhibitors [MoA]"
+      ]
+    },
+    {
+      "product_ndc": "0615-8557",
+      "generic_name": "DOCUSATE SODIUM",
+      "labeler_name": "NCS HealthCare of KY, LLC dba Vangard Labs",
+      "brand_name": "Stool Softener Laxative",
+      "active_ingredients": [
+        {
+          "name": "DOCUSATE SODIUM",
+          "strength": "100 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "0615-8557-39",
+          "description": "30 CAPSULE, LIQUID FILLED in 1 BLISTER PACK (0615-8557-39)",
+          "marketing_start_date": "20241211",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "NCS HealthCare of KY, LLC dba Vangard Labs"
+        ],
+        "rxcui": [
+          "1115005"
+        ],
+        "spl_set_id": [
+          "4d678da0-9ada-4d00-9db9-33b45c776107"
+        ],
+        "unii": [
+          "F05Q2T2JA0"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "CAPSULE, LIQUID FILLED",
+      "spl_id": "90878e80-57b1-4bb3-a052-76fa593d0f67",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20221115",
+      "product_id": "0615-8557_90878e80-57b1-4bb3-a052-76fa593d0f67",
+      "application_number": "M007",
+      "brand_name_base": "Stool Softener Laxative"
+    },
+    {
+      "product_ndc": "0615-8588",
+      "generic_name": "divalproex sodium",
+      "labeler_name": "NCS HealthCare of KY, LLC dba Vangard Labs",
+      "brand_name": "divalproex sodium",
+      "active_ingredients": [
+        {
+          "name": "DIVALPROEX SODIUM",
+          "strength": "500 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "0615-8588-39",
+          "description": "30 TABLET, DELAYED RELEASE in 1 BLISTER PACK (0615-8588-39)",
+          "marketing_start_date": "20250818",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "NCS HealthCare of KY, LLC dba Vangard Labs"
+        ],
+        "rxcui": [
+          "1099625",
+          "1099678",
+          "1099870"
+        ],
+        "spl_set_id": [
+          "f936b9d0-a58f-4fa5-8db9-752dabb837a6"
+        ],
+        "unii": [
+          "644VL95AO6"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "TABLET, DELAYED RELEASE",
+      "spl_id": "3898a9c6-b4ac-4240-94f1-3c76a3df6770",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20240626",
+      "product_id": "0615-8588_3898a9c6-b4ac-4240-94f1-3c76a3df6770",
+      "application_number": "ANDA078853",
+      "brand_name_base": "divalproex sodium",
+      "pharm_class": [
+        "Anti-epileptic Agent [EPC]",
+        "Decreased Central Nervous System Disorganized Electrical Activity [PE]",
+        "Mood Stabilizer [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "0615-8615",
+      "generic_name": "Bumetanide",
+      "labeler_name": "NCS HealthCare of KY, LLC dba Vangard Labs",
+      "brand_name": "Bumetanide",
+      "active_ingredients": [
+        {
+          "name": "BUMETANIDE",
+          "strength": "1 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "0615-8615-05",
+          "description": "15 TABLET in 1 BLISTER PACK (0615-8615-05)",
+          "marketing_start_date": "20260115",
+          "sample": false
+        },
+        {
+          "package_ndc": "0615-8615-39",
+          "description": "30 TABLET in 1 BLISTER PACK (0615-8615-39)",
+          "marketing_start_date": "20260115",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "NCS HealthCare of KY, LLC dba Vangard Labs"
+        ],
+        "rxcui": [
+          "197417",
+          "197418",
+          "197419"
+        ],
+        "spl_set_id": [
+          "fa4e5faf-c91a-457b-bd2b-14a9add51ac8"
+        ],
+        "nui": [
+          "N0000175366",
+          "N0000175590"
+        ],
+        "pharm_class_pe": [
+          "Increased Diuresis at Loop of Henle [PE]"
+        ],
+        "pharm_class_epc": [
+          "Loop Diuretic [EPC]"
+        ],
+        "unii": [
+          "0Y2S3XUQ5H"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "TABLET",
+      "spl_id": "dba39aec-7927-4310-a6d4-ee8de8b7163f",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20250116",
+      "product_id": "0615-8615_dba39aec-7927-4310-a6d4-ee8de8b7163f",
+      "application_number": "ANDA213942",
+      "brand_name_base": "Bumetanide",
+      "pharm_class": [
+        "Increased Diuresis at Loop of Henle [PE]",
+        "Loop Diuretic [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "81033-240",
+      "generic_name": "POTASSIUM CHLORIDE",
+      "labeler_name": "Kesin Pharma Corporation",
+      "brand_name": "POTASSIUM CHLORIDE",
+      "active_ingredients": [
+        {
+          "name": "POTASSIUM CHLORIDE",
+          "strength": "3 g/30mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "81033-240-50",
+          "description": "5 TRAY in 1 CASE (81033-240-50)  / 10 CUP, UNIT-DOSE in 1 TRAY / 30 mL in 1 CUP, UNIT-DOSE (81033-240-30)",
+          "marketing_start_date": "20220815",
+          "sample": false
+        },
+        {
+          "package_ndc": "81033-240-51",
+          "description": "10 TRAY in 1 CASE (81033-240-51)  / 10 CUP, UNIT-DOSE in 1 TRAY / 30 mL in 1 CUP, UNIT-DOSE (81033-240-30)",
+          "marketing_start_date": "20220815",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Kesin Pharma Corporation"
+        ],
+        "rxcui": [
+          "312515"
+        ],
+        "spl_set_id": [
+          "25c2b417-eeea-4ba6-8eb9-a7d8a08c6093"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0381033220512",
+          "0381033220529",
+          "0381033240510",
+          "0381033240503"
+        ],
+        "unii": [
+          "660YQ98I10"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "SOLUTION",
+      "spl_id": "137da9b4-83f0-355f-e063-6294a90af512",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20220815",
+      "product_id": "81033-240_137da9b4-83f0-355f-e063-6294a90af512",
+      "application_number": "ANDA211648",
+      "brand_name_base": "POTASSIUM CHLORIDE",
+      "pharm_class": [
+        "Increased Large Intestinal Motility [PE]",
+        "Inhibition Large Intestine Fluid/Electrolyte Absorption [PE]",
+        "Osmotic Activity [MoA]",
+        "Osmotic Laxative [EPC]",
+        "Potassium Compounds [CS]",
+        "Potassium Salt [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "81298-8552",
+      "generic_name": "Vasopressin",
+      "labeler_name": "Long Grove Pharmaceuticals, LLC",
+      "brand_name": "Vasopressin in 0.9% Sodium Chloride",
+      "active_ingredients": [
+        {
+          "name": "VASOPRESSIN",
+          "strength": ".2 [USP'U]/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "81298-8552-3",
+          "description": "10 VIAL, SINGLE-DOSE in 1 CARTON (81298-8552-3)  / 100 mL in 1 VIAL, SINGLE-DOSE (81298-8552-1)",
+          "marketing_start_date": "20240712",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Long Grove Pharmaceuticals, LLC"
+        ],
+        "rxcui": [
+          "2399907",
+          "2591428"
+        ],
+        "spl_set_id": [
+          "bf4b0b63-0055-40d8-b331-7f9f1ea3214c"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0381298855238",
+          "0381298855436"
+        ],
+        "nui": [
+          "M0022562",
+          "N0000009908",
+          "N0000175360"
+        ],
+        "pharm_class_cs": [
+          "Vasopressins [CS]"
+        ],
+        "pharm_class_pe": [
+          "Vasoconstriction [PE]",
+          "Decreased Diuresis [PE]"
+        ],
+        "unii": [
+          "Y4907O6MFD"
+        ]
+      },
+      "marketing_category": "NDA",
+      "dosage_form": "SOLUTION",
+      "spl_id": "55507afe-de33-407d-bf9d-1b916efa1518",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "INTRAVENOUS"
+      ],
+      "marketing_start_date": "20240712",
+      "product_id": "81298-8552_55507afe-de33-407d-bf9d-1b916efa1518",
+      "application_number": "NDA217766",
+      "brand_name_base": "Vasopressin in 0.9% Sodium Chloride",
+      "pharm_class": [
+        "Decreased Diuresis [PE]",
+        "Vasoconstriction [PE]",
+        "Vasopressins [CS]"
+      ]
+    },
+    {
+      "product_ndc": "81607-023",
+      "generic_name": "TERIPARATIDE",
+      "labeler_name": "Orbicular Pharmaceutical Technologies Private Limited",
+      "brand_name": "TERIPARATIDE",
+      "active_ingredients": [
+        {
+          "name": "TERIPARATIDE",
+          "strength": "250 ug/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "81607-023-03",
+          "description": "1 SYRINGE in 1 CARTON (81607-023-03)  / 2.24 mL in 1 SYRINGE",
+          "marketing_start_date": "20261223",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Orbicular Pharmaceutical Technologies Private Limited"
+        ],
+        "spl_set_id": [
+          "cbb90042-1753-4d84-84e3-76d6be8292d0"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0381607023037"
+        ],
+        "nui": [
+          "M0015931",
+          "N0000180852"
+        ],
+        "pharm_class_cs": [
+          "Parathyroid Hormone [CS]"
+        ],
+        "pharm_class_epc": [
+          "Parathyroid Hormone Analog [EPC]"
+        ],
+        "unii": [
+          "10T9CSU89I"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "INJECTION, SOLUTION",
+      "spl_id": "12d53599-6abe-44d2-81a5-5629797cce04",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "SUBCUTANEOUS"
+      ],
+      "marketing_start_date": "20261223",
+      "product_id": "81607-023_12d53599-6abe-44d2-81a5-5629797cce04",
+      "application_number": "ANDA215844",
+      "brand_name_base": "TERIPARATIDE",
+      "pharm_class": [
+        "Parathyroid Hormone Analog [EPC]",
+        "Parathyroid Hormone [CS]"
+      ]
+    },
+    {
+      "product_ndc": "81964-212",
+      "generic_name": "Amoxicillin and Clavulanate Potassium",
+      "labeler_name": "USAntibiotics, LLC",
+      "brand_name": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
+      "active_ingredients": [
+        {
+          "name": "AMOXICILLIN",
+          "strength": "125 mg/5mL"
+        },
+        {
+          "name": "CLAVULANATE POTASSIUM",
+          "strength": "31.25 mg/5mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "81964-212-01",
+          "description": "75 mL in 1 BOTTLE (81964-212-01)",
+          "marketing_start_date": "20221205",
+          "sample": false
+        },
+        {
+          "package_ndc": "81964-212-03",
+          "description": "100 mL in 1 BOTTLE (81964-212-03)",
+          "marketing_start_date": "20221205",
+          "sample": false
+        },
+        {
+          "package_ndc": "81964-212-05",
+          "description": "150 mL in 1 BOTTLE (81964-212-05)",
+          "marketing_start_date": "20221205",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "USAntibiotics, LLC"
+        ],
+        "rxcui": [
+          "562508",
+          "617302",
+          "617322"
+        ],
+        "spl_set_id": [
+          "c4a6deb5-0bcd-4fa3-b19b-a82fa1dd14f3"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0381964221145",
+          "0381964212037",
+          "0381964212051"
+        ],
+        "unii": [
+          "Q42OMW3AT8",
+          "804826J2HU"
+        ]
+      },
+      "marketing_category": "NDA AUTHORIZED GENERIC",
+      "dosage_form": "FOR SUSPENSION",
+      "spl_id": "5bba212f-9bf8-29b5-e063-6394a90a8cd2",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20221205",
+      "product_id": "81964-212_5bba212f-9bf8-29b5-e063-6394a90a8cd2",
+      "application_number": "NDA050575",
+      "brand_name_base": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
+      "pharm_class": [
+        "Penicillin-class Antibacterial [EPC]",
+        "Penicillins [CS]",
+        "beta Lactamase Inhibitor [EPC]",
+        "beta Lactamase Inhibitors [MoA]"
+      ]
+    },
+    {
+      "product_ndc": "84126-052",
+      "generic_name": "Aluminum chlorohydrate",
+      "labeler_name": "The Procter & Gamble Manufacturing Company",
+      "brand_name": "Gillette Dryshield Power Rush Dry",
+      "active_ingredients": [
+        {
+          "name": "ALUMINUM CHLOROHYDRATE ANHYDROUS",
+          "strength": "24.5 g/100g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "84126-052-12",
+          "description": "122 g in 1 CAN (84126-052-12)",
+          "marketing_start_date": "20240201",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20261231",
+      "openfda": {
+        "manufacturer_name": [
+          "The Procter & Gamble Manufacturing Company"
+        ],
+        "spl_set_id": [
+          "27c5aae1-17cf-4951-e063-6394a90aae8f"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "407PSC3OC7"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "AEROSOL, SPRAY",
+      "spl_id": "474862b2-6a87-776b-e063-6394a90acb8e",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20240201",
+      "product_id": "84126-052_474862b2-6a87-776b-e063-6394a90acb8e",
+      "application_number": "M019",
+      "brand_name_base": "Gillette Dryshield Power Rush Dry"
+    },
+    {
+      "product_ndc": "0781-6135",
+      "generic_name": "Penicillin G Potassium",
+      "labeler_name": "Sandoz Inc",
+      "brand_name": "Penicillin G Potassium",
+      "active_ingredients": [
+        {
+          "name": "PENICILLIN G POTASSIUM",
+          "strength": "5000000 [iU]/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "0781-6135-95",
+          "description": "10 VIAL in 1 CARTON (0781-6135-95)  / 1 INJECTION, POWDER, FOR SOLUTION in 1 VIAL (0781-6135-94)",
+          "marketing_start_date": "20010830",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "rxcui": [
+          "863538"
+        ],
+        "spl_set_id": [
+          "91950983-4884-40d1-abd8-bcc953d61b7f"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "VL775ZTH4C"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "INJECTION, POWDER, FOR SOLUTION",
+      "spl_id": "e76e56d8-13b5-4520-8aa3-9202ceef1a03",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "INTRAMUSCULAR",
+        "INTRAVENOUS"
+      ],
+      "marketing_start_date": "20010830",
+      "product_id": "0781-6135_e76e56d8-13b5-4520-8aa3-9202ceef1a03",
+      "application_number": "ANDA065079",
+      "brand_name_base": "Penicillin G Potassium",
+      "pharm_class": [
+        "Penicillin-class Antibacterial [EPC]",
+        "Penicillins [CS]"
+      ]
+    },
+    {
+      "product_ndc": "83711-146",
+      "generic_name": "Roll On Antiperspirant Deodorant",
+      "labeler_name": "Evernark, LLC",
+      "brand_name": "Suave Roll on Powder Antiperspirant",
+      "active_ingredients": [
+        {
+          "name": "ALUMINUM CHLOROHYDRATE",
+          "strength": "17.6 g/100g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "83711-146-27",
+          "description": "80 g in 1 APPLICATOR (83711-146-27)",
+          "marketing_start_date": "20251023",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Evernark, LLC"
+        ],
+        "spl_set_id": [
+          "41d5409e-1125-9d71-e063-6294a90a9be3"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0383711005619"
+        ],
+        "unii": [
+          "HPN8MZW13M"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "GEL",
+      "spl_id": "60a84a2c-8f84-b57d-e063-6294a90adb41",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20251023",
+      "product_id": "83711-146_60a84a2c-8f84-b57d-e063-6294a90adb41",
+      "application_number": "M019",
+      "brand_name_base": "Suave Roll on Powder Antiperspirant"
+    },
+    {
+      "product_ndc": "0781-3531",
+      "generic_name": "Paclitaxel",
+      "labeler_name": "Sandoz Inc",
+      "brand_name": "Paclitaxel",
+      "active_ingredients": [
+        {
+          "name": "PACLITAXEL",
+          "strength": "100 mg/20mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "0781-3531-91",
+          "description": "1 VIAL, SINGLE-DOSE in 1 CARTON (0781-3531-91)  / 20 mL in 1 VIAL, SINGLE-DOSE",
+          "marketing_start_date": "20241009",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "rxcui": [
+          "583214"
+        ],
+        "spl_set_id": [
+          "15ca4829-8fee-45f9-b4bc-b31c15732cd6"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0307813531913"
+        ],
+        "nui": [
+          "N0000175085",
+          "N0000175592"
+        ],
+        "pharm_class_pe": [
+          "Microtubule Inhibition [PE]"
+        ],
+        "pharm_class_epc": [
+          "Microtubule Inhibitor [EPC]"
+        ],
+        "unii": [
+          "P88XT4IS4D"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "INJECTION, POWDER, LYOPHILIZED, FOR SUSPENSION",
+      "spl_id": "374cacf2-c5ef-4958-e063-6294a90a5b3c",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "INTRAVENOUS"
+      ],
+      "marketing_start_date": "20241008",
+      "product_id": "0781-3531_374cacf2-c5ef-4958-e063-6294a90a5b3c",
+      "application_number": "ANDA212700",
+      "brand_name_base": "Paclitaxel",
+      "pharm_class": [
+        "Microtubule Inhibition [PE]",
+        "Microtubule Inhibitor [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "84003-037",
+      "marketing_end_date": "20261231",
+      "generic_name": "OCTISALATE, OCTOCRYLENE, TITANIUM DIOXIDE, ZINC OXIDE",
+      "labeler_name": "Dolce & Gabbana Beauty S.R.L",
+      "brand_name": "Dolce and Gabbana Everlast Foundation SPF 20 37W Deep",
+      "active_ingredients": [
+        {
+          "name": "OCTISALATE",
+          "strength": "35 mg/mL"
+        },
+        {
+          "name": "OCTOCRYLENE",
+          "strength": "50 mg/mL"
+        },
+        {
+          "name": "TITANIUM DIOXIDE",
+          "strength": "5 mg/mL"
+        },
+        {
+          "name": "ZINC OXIDE",
+          "strength": "18.8 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "84003-037-00",
+          "description": "1 BOTTLE, PUMP in 1 CARTON (84003-037-00)  / 27 mL in 1 BOTTLE, PUMP",
+          "marketing_start_date": "20240501",
+          "marketing_end_date": "20261231",
+          "sample": false
+        },
+        {
+          "package_ndc": "84003-037-01",
+          "description": "1 BOTTLE, PUMP in 1 CARTON (84003-037-01)  / 27 mL in 1 BOTTLE, PUMP",
+          "marketing_start_date": "20240501",
+          "marketing_end_date": "20261231",
+          "sample": true
+        }
+      ],
+      "openfda": {
+        "manufacturer_name": [
+          "Dolce & Gabbana Beauty S.R.L"
+        ],
+        "spl_set_id": [
+          "9b2c4567-fde7-4b76-9988-b2cba2d3747e"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "8054754402186",
+          "8054754402582"
+        ],
+        "unii": [
+          "4X49Y0596W",
+          "5A68WGF6WM",
+          "15FIX9V2JP",
+          "SOI2LOH54Z"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "EMULSION",
+      "spl_id": "611a561a-110c-883f-e063-6294a90a6115",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20240501",
+      "product_id": "84003-037_611a561a-110c-883f-e063-6294a90a6115",
+      "application_number": "M020",
+      "brand_name_base": "Dolce and Gabbana Everlast Foundation SPF 20 37W Deep"
+    },
+    {
+      "product_ndc": "82796-100",
+      "generic_name": "Minoxidil",
+      "labeler_name": "RESTORATION HOLDINGS, LLC",
+      "brand_name": "Minoxidil (for Men)",
+      "brand_name_suffix": "(for Men)",
+      "active_ingredients": [
+        {
+          "name": "MINOXIDIL",
+          "strength": "50 mg/g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "82796-100-01",
+          "description": "1 CONTAINER in 1 BOX (82796-100-01)  / 60 g in 1 CONTAINER",
+          "marketing_start_date": "20230101",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "RESTORATION HOLDINGS, LLC"
+        ],
+        "rxcui": [
+          "645146"
+        ],
+        "spl_set_id": [
+          "e18223ad-642e-81a5-e053-2a95a90a0752"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "nui": [
+          "N0000175379",
+          "N0000175564"
+        ],
+        "pharm_class_pe": [
+          "Arteriolar Vasodilation [PE]"
+        ],
+        "pharm_class_epc": [
+          "Arteriolar Vasodilator [EPC]"
+        ],
+        "unii": [
+          "5965120SH1"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "AEROSOL, FOAM",
+      "spl_id": "28f9ca10-20c6-b301-e063-6294a90af33c",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20230101",
+      "product_id": "82796-100_28f9ca10-20c6-b301-e063-6294a90af33c",
+      "application_number": "ANDA209074",
+      "brand_name_base": "Minoxidil",
+      "pharm_class": [
+        "Arteriolar Vasodilation [PE]",
+        "Arteriolar Vasodilator [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "82804-224",
+      "generic_name": "tadalafil",
+      "labeler_name": "Proficient Rx LP",
+      "brand_name": "tadalafil",
+      "active_ingredients": [
+        {
+          "name": "TADALAFIL",
+          "strength": "10 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "82804-224-30",
+          "description": "30 TABLET, FILM COATED in 1 BOTTLE, PLASTIC (82804-224-30)",
+          "marketing_start_date": "20250521",
+          "sample": false
+        },
+        {
+          "package_ndc": "82804-224-90",
+          "description": "90 TABLET, FILM COATED in 1 BOTTLE, PLASTIC (82804-224-90)",
+          "marketing_start_date": "20250521",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Proficient Rx LP"
+        ],
+        "rxcui": [
+          "484814"
+        ],
+        "spl_set_id": [
+          "7976c4ec-ecc4-4a49-a4fe-f990aece2d3c"
+        ],
+        "upc": [
+          "0382804224302"
+        ],
+        "nui": [
+          "N0000175599",
+          "N0000020026"
+        ],
+        "pharm_class_epc": [
+          "Phosphodiesterase 5 Inhibitor [EPC]"
+        ],
+        "pharm_class_moa": [
+          "Phosphodiesterase 5 Inhibitors [MoA]"
+        ],
+        "unii": [
+          "742SXX0ICT"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "TABLET, FILM COATED",
+      "spl_id": "7976c4ec-ecc4-4a49-a4fe-f990aece2d3c",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20190326",
+      "product_id": "82804-224_7976c4ec-ecc4-4a49-a4fe-f990aece2d3c",
+      "application_number": "ANDA209250",
+      "brand_name_base": "tadalafil",
+      "pharm_class": [
+        "Phosphodiesterase 5 Inhibitor [EPC]",
+        "Phosphodiesterase 5 Inhibitors [MoA]"
+      ]
+    },
+    {
+      "product_ndc": "82868-042",
+      "generic_name": "Glimepiride",
+      "labeler_name": "Northwind Health Company, LLC",
+      "brand_name": "Glimepiride",
+      "active_ingredients": [
+        {
+          "name": "GLIMEPIRIDE",
+          "strength": "2 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "82868-042-90",
+          "description": "90 TABLET in 1 BOTTLE, PLASTIC (82868-042-90)",
+          "marketing_start_date": "20240126",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20261231",
+      "openfda": {
+        "manufacturer_name": [
+          "Northwind Health Company, LLC"
+        ],
+        "rxcui": [
+          "199246"
+        ],
+        "spl_set_id": [
+          "10a36c79-1b24-46b7-e063-6294a90a8dca"
+        ],
+        "nui": [
+          "N0000175608",
+          "M0020795"
+        ],
+        "pharm_class_epc": [
+          "Sulfonylurea [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Sulfonylurea Compounds [CS]"
+        ],
+        "unii": [
+          "6KY687524K"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "TABLET",
+      "spl_id": "46dcab92-b42f-b3f1-e063-6394a90a17c3",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20240126",
+      "product_id": "82868-042_46dcab92-b42f-b3f1-e063-6394a90a17c3",
+      "application_number": "ANDA202759",
+      "brand_name_base": "Glimepiride",
+      "pharm_class": [
+        "Sulfonylurea Compounds [CS]",
+        "Sulfonylurea [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "82953-081",
+      "generic_name": "Avobenzone ,Homosalate,Octocrylene, Octisalate",
+      "labeler_name": "Cosmuses Cosmetics (Ningbo) Co., Ltd.",
+      "brand_name": "SPF30 Sunscreen 01",
+      "brand_name_suffix": "01",
+      "active_ingredients": [
+        {
+          "name": "AVOBENZONE",
+          "strength": "2.7 g/100mL"
+        },
+        {
+          "name": "HOMOSALATE",
+          "strength": "7 g/100mL"
+        },
+        {
+          "name": "OCTOCRYLENE",
+          "strength": "7 g/100mL"
+        },
+        {
+          "name": "OCTISALATE",
+          "strength": "4.5 g/100mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "82953-081-01",
+          "description": "15 mL in 1 VIAL, PLASTIC (82953-081-01)",
+          "marketing_start_date": "20260715",
+          "sample": false
+        },
+        {
+          "package_ndc": "82953-081-02",
+          "description": "10 mL in 1 VIAL, PLASTIC (82953-081-02)",
+          "marketing_start_date": "20260715",
+          "sample": false
+        },
+        {
+          "package_ndc": "82953-081-03",
+          "description": "12 mL in 1 VIAL, PLASTIC (82953-081-03)",
+          "marketing_start_date": "20260715",
+          "sample": false
+        },
+        {
+          "package_ndc": "82953-081-04",
+          "description": "20 mL in 1 VIAL, PLASTIC (82953-081-04)",
+          "marketing_start_date": "20260715",
+          "sample": false
+        },
+        {
+          "package_ndc": "82953-081-05",
+          "description": "30 mL in 1 VIAL, PLASTIC (82953-081-05)",
+          "marketing_start_date": "20260715",
+          "sample": false
+        },
+        {
+          "package_ndc": "82953-081-06",
+          "description": "35 mL in 1 VIAL, PLASTIC (82953-081-06)",
+          "marketing_start_date": "20260715",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Cosmuses Cosmetics (Ningbo) Co., Ltd."
+        ],
+        "spl_set_id": [
+          "5b04751d-32e9-a7e2-e063-6294a90aefbd"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "G63QQF2NOX",
+          "V06SV4M95S",
+          "5A68WGF6WM",
+          "4X49Y0596W"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "SPRAY",
+      "spl_id": "5b0476fd-f170-cbc1-e063-6394a90a4b6c",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20260715",
+      "product_id": "82953-081_5b0476fd-f170-cbc1-e063-6394a90a4b6c",
+      "application_number": "M020",
+      "brand_name_base": "SPF30 Sunscreen"
+    },
+    {
+      "product_ndc": "82969-5338",
+      "generic_name": "SYMPHYTUM OFFICINALE",
+      "labeler_name": "Total Operations Management LLC DBA:Bestmade Natural Products Micro",
+      "brand_name": "BMNP SYMPHYTUM OFFICINALE",
+      "active_ingredients": [
+        {
+          "name": "COMFREY ROOT",
+          "strength": "30 [hp_C]/g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "82969-5338-1",
+          "description": "25 g in 1 BOTTLE, GLASS (82969-5338-1)",
+          "marketing_start_date": "20260601",
+          "sample": false
+        },
+        {
+          "package_ndc": "82969-5338-2",
+          "description": "8 g in 1 BOTTLE, GLASS (82969-5338-2)",
+          "marketing_start_date": "20260601",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "UNAPPROVED HOMEOPATHIC",
+      "dosage_form": "GLOBULE",
+      "spl_id": "5d6ad631-03f0-09b9-e063-6294a90a4659",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20260601",
+      "product_id": "82969-5338_5d6ad631-03f0-09b9-e063-6294a90a4659",
+      "brand_name_base": "BMNP SYMPHYTUM OFFICINALE"
+    },
+    {
+      "product_ndc": "83027-0018",
+      "marketing_end_date": "20280731",
+      "generic_name": "Dioscorea Villosa, Glycyrrhiza Glabra, Hamamelis Virginiana, Rubus Idaeus, Viburnum Opulus, Caulophyllum Thalictroides, Oophorinum (Suis), Uterus (Suis), Human Growth Hormone (HGH), Ignatia Amara",
+      "labeler_name": "Nutritional Specialties, Inc.",
+      "brand_name": "Female Liquescence",
+      "active_ingredients": [
+        {
+          "name": "DIOSCOREA VILLOSA TUBER",
+          "strength": "2 [hp_X]/mL"
+        },
+        {
+          "name": "GLYCYRRHIZA GLABRA",
+          "strength": "2 [hp_X]/mL"
+        },
+        {
+          "name": "HAMAMELIS VIRGINIANA ROOT BARK/STEM BARK",
+          "strength": "2 [hp_X]/mL"
+        },
+        {
+          "name": "RUBUS IDAEUS LEAF",
+          "strength": "2 [hp_X]/mL"
+        },
+        {
+          "name": "VIBURNUM OPULUS BARK",
+          "strength": "2 [hp_X]/mL"
+        },
+        {
+          "name": "CAULOPHYLLUM THALICTROIDES ROOT",
+          "strength": "3 [hp_X]/mL"
+        },
+        {
+          "name": "SUS SCROFA OVARY",
+          "strength": "6 [hp_X]/mL"
+        },
+        {
+          "name": "SUS SCROFA UTERUS",
+          "strength": "6 [hp_X]/mL"
+        },
+        {
+          "name": "SOMATROPIN",
+          "strength": "12 [hp_X]/mL"
+        },
+        {
+          "name": "STRYCHNOS IGNATII SEED",
+          "strength": "12 [hp_X]/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "83027-0018-1",
+          "description": "120 mL in 1 BOTTLE, GLASS (83027-0018-1)",
+          "marketing_start_date": "20230222",
+          "marketing_end_date": "20280731",
+          "sample": false
+        }
+      ],
+      "openfda": {
+        "manufacturer_name": [
+          "Nutritional Specialties, Inc."
+        ],
+        "spl_set_id": [
+          "fc8b2c91-d4b3-410e-b952-b1f53e0030af"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0649818020093"
+        ],
+        "nui": [
+          "N0000185371",
+          "N0000185375",
+          "N0000175629",
+          "N0000184306",
+          "M0000728",
+          "M0006342",
+          "M0016962",
+          "N0000175606",
+          "M0028842"
+        ],
+        "pharm_class_epc": [
+          "Non-Standardized Food Allergenic Extract [EPC]",
+          "Non-Standardized Plant Allergenic Extract [EPC]",
+          "Recombinant Human Growth Hormone [EPC]"
+        ],
+        "pharm_class_pe": [
+          "Increased Histamine Release [PE]",
+          "Cell-mediated Immunity [PE]"
+        ],
+        "pharm_class_cs": [
+          "Allergens [CS]",
+          "Dietary Proteins [CS]",
+          "Plant Proteins [CS]",
+          "Human Growth Hormone [CS]"
+        ],
+        "unii": [
+          "IWY3IWX2G8",
+          "2788Z9758H",
+          "T7S323PKJS",
+          "8O2V33JG64",
+          "T1UG6H6805",
+          "JTJ6HH6YEH",
+          "S7YTV04R8O",
+          "2595C75F1P",
+          "NQX9KB6PCL",
+          "1NM3M2487K"
+        ]
+      },
+      "marketing_category": "UNAPPROVED HOMEOPATHIC",
+      "dosage_form": "LIQUID",
+      "spl_id": "d4d33781-5365-4a0b-980d-9e3f2a825191",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20230222",
+      "product_id": "83027-0018_d4d33781-5365-4a0b-980d-9e3f2a825191",
+      "brand_name_base": "Female Liquescence",
+      "pharm_class": [
+        "Allergens [CS]",
+        "Cell-mediated Immunity [PE]",
+        "Dietary Proteins [CS]",
+        "Human Growth Hormone [CS]",
+        "Increased Histamine Release [PE]",
+        "Non-Standardized Food Allergenic Extract [EPC]",
+        "Non-Standardized Plant Allergenic Extract [EPC]",
+        "Plant Proteins [CS]",
+        "Recombinant Human Growth Hormone [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "83059-0168",
+      "generic_name": "Acetaminophen 500 mg",
+      "labeler_name": "Shield Pharmaceuticals Corp",
+      "brand_name": "Extra Strength Pain Reliever mini softgels",
+      "active_ingredients": [
+        {
+          "name": "ACETAMINOPHEN",
+          "strength": "500 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Shield Pharmaceuticals Corp"
+        ],
+        "rxcui": [
+          "198439"
+        ],
+        "spl_set_id": [
+          "0ebb1902-6f8a-4bfb-9f2e-839d43bfca37"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "362O9ITL9D"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "CAPSULE, LIQUID FILLED",
+      "spl_id": "583e4167-fdd9-c249-e063-6294a90aba21",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20260804",
+      "product_id": "83059-0168_583e4167-fdd9-c249-e063-6294a90aba21",
+      "application_number": "M013",
+      "brand_name_base": "Extra Strength Pain Reliever mini softgels"
+    },
+    {
+      "product_ndc": "83224-372",
+      "generic_name": "MENTHOL",
+      "labeler_name": "NHR SCIENCE CORP",
+      "brand_name": "PARACTIN QuantumActiv Pain Relief Cream",
+      "active_ingredients": [
+        {
+          "name": "MENTHOL",
+          "strength": "15 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "83224-372-00",
+          "description": "59.15 mL in 1 JAR (83224-372-00)",
+          "marketing_start_date": "20221017",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "NHR SCIENCE CORP"
+        ],
+        "rxcui": [
+          "1045482"
+        ],
+        "spl_set_id": [
+          "ae2f89cf-120c-4c6f-9e81-4560e6fa0373"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "L7T10EIP3A"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "CREAM",
+      "spl_id": "0976e636-18bd-0818-e063-6294a90adeb8",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20221017",
+      "product_id": "83224-372_0976e636-18bd-0818-e063-6294a90adeb8",
+      "application_number": "M017",
+      "brand_name_base": "PARACTIN QuantumActiv Pain Relief Cream"
+    },
+    {
+      "product_ndc": "83301-0009",
+      "generic_name": "Metformin Hydrochloride",
+      "labeler_name": "Mullan Pharmaceutical Inc.",
+      "brand_name": "Metformin Hydrochloride",
+      "active_ingredients": [
+        {
+          "name": "METFORMIN HYDROCHLORIDE",
+          "strength": "850 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "83301-0009-1",
+          "description": "100 TABLET, COATED in 1 BOTTLE (83301-0009-1)",
+          "marketing_start_date": "20240101",
+          "sample": false
+        },
+        {
+          "package_ndc": "83301-0009-2",
+          "description": "500 TABLET, COATED in 1 BOTTLE (83301-0009-2)",
+          "marketing_start_date": "20240101",
+          "sample": false
+        },
+        {
+          "package_ndc": "83301-0009-3",
+          "description": "1000 TABLET, COATED in 1 BOTTLE (83301-0009-3)",
+          "marketing_start_date": "20240101",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Mullan Pharmaceutical Inc."
+        ],
+        "rxcui": [
+          "861004",
+          "861007",
+          "861010"
+        ],
+        "spl_set_id": [
+          "082b4de9-e452-fe71-e063-6394a90ac863"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0383301001014",
+          "0383301000826",
+          "0383301000925"
+        ],
+        "unii": [
+          "786Z46389E"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "TABLET, COATED",
+      "spl_id": "423f5f82-8524-65aa-e063-6294a90a1180",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20240101",
+      "product_id": "83301-0009_423f5f82-8524-65aa-e063-6294a90a1180",
+      "application_number": "ANDA205096",
+      "brand_name_base": "Metformin Hydrochloride",
+      "pharm_class": [
+        "Biguanide [EPC]",
+        "Biguanides [CS]"
+      ]
+    },
+    {
+      "product_ndc": "83324-211",
+      "generic_name": "Oxymetazoline hydrochloride",
+      "labeler_name": "CHAIN DRUG MARKETING ASSOCIATION",
+      "brand_name": "Quality Choicel Nasal Mist Extra Moisturizing",
+      "brand_name_suffix": "Nasal Mist Extra Moisturizing",
+      "active_ingredients": [
+        {
+          "name": "OXYMETAZOLINE HYDROCHLORIDE",
+          "strength": ".05 g/100mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "83324-211-01",
+          "description": "1 BOTTLE, SPRAY in 1 CARTON (83324-211-01)  / 30 mL in 1 BOTTLE, SPRAY",
+          "marketing_start_date": "20250502",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "CHAIN DRUG MARKETING ASSOCIATION"
+        ],
+        "rxcui": [
+          "1000990"
+        ],
+        "spl_set_id": [
+          "460f0cc1-6a85-4d79-af87-a94fd151769e"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "K89MJ0S5VY"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "SPRAY",
+      "spl_id": "aaf8158e-c01d-4a84-a0ec-e6343fb889d6",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "NASAL"
+      ],
+      "marketing_start_date": "20250502",
+      "product_id": "83324-211_aaf8158e-c01d-4a84-a0ec-e6343fb889d6",
+      "application_number": "M012",
+      "brand_name_base": "Quality Choicel",
+      "pharm_class": [
+        "Imidazolines [CS]",
+        "Increased Sympathetic Activity [PE]",
+        "Vasoconstriction [PE]",
+        "Vasoconstrictor [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "83465-421",
+      "generic_name": "Antiseptic and Skin Protectant Gel",
+      "labeler_name": "I2Pure Corp",
+      "brand_name": "I2Pure I2Rx",
+      "active_ingredients": [
+        {
+          "name": "GLYCERIN",
+          "strength": "25.9 g/30mL"
+        },
+        {
+          "name": "IODINE",
+          "strength": "95 mg/30mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "83465-421-30",
+          "description": "30 mL in 1 TUBE (83465-421-30)",
+          "marketing_start_date": "20260511",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "I2Pure Corp"
+        ],
+        "spl_set_id": [
+          "51941ac4-b20e-4da2-e063-6394a90aa7ee"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0383465421307"
+        ],
+        "nui": [
+          "N0000185370",
+          "N0000175629",
+          "N0000184306",
+          "N0000185001",
+          "M0000728",
+          "M0009417"
+        ],
+        "pharm_class_epc": [
+          "Non-Standardized Chemical Allergen [EPC]"
+        ],
+        "pharm_class_pe": [
+          "Increased Histamine Release [PE]",
+          "Cell-mediated Immunity [PE]",
+          "Increased IgG Production [PE]"
+        ],
+        "pharm_class_cs": [
+          "Allergens [CS]",
+          "Glycerol [CS]"
+        ],
+        "unii": [
+          "PDC6A3C0OX",
+          "9679TC07X4"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "GEL",
+      "spl_id": "5ca0fa08-564f-06c5-e063-6294a90a5593",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20260511",
+      "product_id": "83465-421_5ca0fa08-564f-06c5-e063-6294a90a5593",
+      "application_number": "M003",
+      "brand_name_base": "I2Pure I2Rx",
+      "pharm_class": [
+        "Allergens [CS]",
+        "Cell-mediated Immunity [PE]",
+        "Glycerol [CS]",
+        "Increased Histamine Release [PE]",
+        "Increased IgG Production [PE]",
+        "Non-Standardized Chemical Allergen [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "0781-3420",
+      "generic_name": "treprostinil",
+      "labeler_name": "Sandoz Inc",
+      "brand_name": "Treprostinil",
+      "active_ingredients": [
+        {
+          "name": "TREPROSTINIL",
+          "strength": "20 mg/20mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "0781-3420-80",
+          "description": "1 VIAL, MULTI-DOSE in 1 CARTON (0781-3420-80)  / 20 mL in 1 VIAL, MULTI-DOSE",
+          "marketing_start_date": "20190325",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Sandoz Inc"
+        ],
+        "rxcui": [
+          "349407",
+          "349408",
+          "349409",
+          "349410"
+        ],
+        "spl_set_id": [
+          "473297ca-a872-4052-a053-87dc8f0d3c13"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "nui": [
+          "N0000175416",
+          "M0017817",
+          "N0000009909"
+        ],
+        "pharm_class_epc": [
+          "Prostacycline Vasodilator [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Prostaglandins I [CS]"
+        ],
+        "pharm_class_pe": [
+          "Vasodilation [PE]"
+        ],
+        "unii": [
+          "059QF0KO0R",
+          "RUM6K67ESG"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "INJECTION",
+      "spl_id": "fe80d00e-9eba-4192-9515-f9a5ad686a53",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "INTRAVENOUS",
+        "SUBCUTANEOUS"
+      ],
+      "marketing_start_date": "20190325",
+      "product_id": "0781-3420_fe80d00e-9eba-4192-9515-f9a5ad686a53",
+      "application_number": "ANDA203649",
+      "brand_name_base": "Treprostinil",
+      "pharm_class": [
+        "Prostacycline Vasodilator [EPC]",
+        "Prostaglandins I [CS]",
+        "Vasodilation [PE]"
+      ]
+    },
+    {
+      "product_ndc": "85601-090",
+      "generic_name": "Silica, Sodium Fluoride, Tocopheryl Acetate, Tetrasodium Pyrophosphate",
+      "labeler_name": "ATOSAFE CO., Ltd",
+      "brand_name": "DENTI BUONGIORNO PLAQUE CARE LEMON MINT TOOTH",
+      "active_ingredients": [
+        {
+          "name": ".ALPHA.-TOCOPHEROL ACETATE",
+          "strength": ".2 g/100g"
+        },
+        {
+          "name": "SODIUM PYROPHOSPHATE",
+          "strength": ".5 g/100g"
+        },
+        {
+          "name": "SILICON DIOXIDE",
+          "strength": "17 g/100g"
+        },
+        {
+          "name": "SODIUM FLUORIDE",
+          "strength": ".22 g/100g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "85601-090-02",
+          "description": "1 TUBE in 1 CARTON (85601-090-02)  / 100 g in 1 TUBE (85601-090-01)",
+          "marketing_start_date": "20260102",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "ATOSAFE CO., Ltd"
+        ],
+        "spl_set_id": [
+          "487c5036-0eb0-ada9-e063-6394a90aa02e"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "9E8X80D2L0",
+          "O352864B8Z",
+          "ETJ7Z6XBU4",
+          "8ZYQ1474W7"
+        ]
+      },
+      "marketing_category": "UNAPPROVED DRUG OTHER",
+      "dosage_form": "PASTE, DENTIFRICE",
+      "spl_id": "487c5015-96d9-a56d-e063-6394a90a5c3a",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20260102",
+      "product_id": "85601-090_487c5015-96d9-a56d-e063-6394a90a5c3a",
+      "brand_name_base": "DENTI BUONGIORNO PLAQUE CARE LEMON MINT TOOTH"
+    },
+    {
+      "product_ndc": "85742-025",
+      "generic_name": "Metronidazole",
+      "labeler_name": "Kanchan Healthcare Inc",
+      "brand_name": "Metronidazole",
+      "active_ingredients": [
+        {
+          "name": "METRONIDAZOLE",
+          "strength": "500 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "85742-025-24",
+          "description": "50 TABLET, FILM COATED in 1 BOTTLE (85742-025-24)",
+          "marketing_start_date": "20260619",
+          "sample": false
+        },
+        {
+          "package_ndc": "85742-025-25",
+          "description": "500 TABLET, FILM COATED in 1 BOTTLE (85742-025-25)",
+          "marketing_start_date": "20260619",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Kanchan Healthcare Inc"
+        ],
+        "rxcui": [
+          "311681",
+          "314106"
+        ],
+        "spl_set_id": [
+          "8836334e-6db4-44be-bc9e-099b26322cf4"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0385742024256",
+          "0385742025253",
+          "0385742024249"
+        ],
+        "nui": [
+          "N0000175435",
+          "M0014907"
+        ],
+        "pharm_class_epc": [
+          "Nitroimidazole Antimicrobial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Nitroimidazoles [CS]"
+        ],
+        "unii": [
+          "140QMO216E"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "TABLET, FILM COATED",
+      "spl_id": "662b4c08-b4f3-42b8-bf9c-956b6dae3593",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20260619",
+      "product_id": "85742-025_662b4c08-b4f3-42b8-bf9c-956b6dae3593",
+      "application_number": "ANDA209794",
+      "brand_name_base": "Metronidazole",
+      "pharm_class": [
+        "Nitroimidazole Antimicrobial [EPC]",
+        "Nitroimidazoles [CS]"
+      ]
+    },
+    {
+      "product_ndc": "85766-203",
+      "generic_name": "Clarithromycin",
+      "labeler_name": "Sportpharm LLC",
+      "brand_name": "Clarithromycin",
+      "active_ingredients": [
+        {
+          "name": "CLARITHROMYCIN",
+          "strength": "500 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "85766-203-01",
+          "description": "100 TABLET, FILM COATED in 1 BOTTLE (85766-203-01)",
+          "marketing_start_date": "20260624",
+          "sample": false
+        },
+        {
+          "package_ndc": "85766-203-05",
+          "description": "5 TABLET, FILM COATED in 1 BOTTLE (85766-203-05)",
+          "marketing_start_date": "20260624",
+          "sample": false
+        },
+        {
+          "package_ndc": "85766-203-07",
+          "description": "7 TABLET, FILM COATED in 1 BOTTLE (85766-203-07)",
+          "marketing_start_date": "20260624",
+          "sample": false
+        },
+        {
+          "package_ndc": "85766-203-10",
+          "description": "10 TABLET, FILM COATED in 1 BOTTLE (85766-203-10)",
+          "marketing_start_date": "20260624",
+          "sample": false
+        },
+        {
+          "package_ndc": "85766-203-14",
+          "description": "14 TABLET, FILM COATED in 1 BOTTLE (85766-203-14)",
+          "marketing_start_date": "20260916",
+          "sample": false
+        },
+        {
+          "package_ndc": "85766-203-15",
+          "description": "15 TABLET, FILM COATED in 1 BOTTLE (85766-203-15)",
+          "marketing_start_date": "20260624",
+          "sample": false
+        },
+        {
+          "package_ndc": "85766-203-20",
+          "description": "20 TABLET, FILM COATED in 1 BOTTLE (85766-203-20)",
+          "marketing_start_date": "20260624",
+          "sample": false
+        },
+        {
+          "package_ndc": "85766-203-30",
+          "description": "30 TABLET, FILM COATED in 1 BOTTLE (85766-203-30)",
+          "marketing_start_date": "20260624",
+          "sample": false
+        },
+        {
+          "package_ndc": "85766-203-60",
+          "description": "60 TABLET, FILM COATED in 1 BOTTLE (85766-203-60)",
+          "marketing_start_date": "20260624",
+          "sample": false
+        },
+        {
+          "package_ndc": "85766-203-90",
+          "description": "90 TABLET, FILM COATED in 1 BOTTLE (85766-203-90)",
+          "marketing_start_date": "20260624",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Sportpharm LLC"
+        ],
+        "rxcui": [
+          "197516",
+          "197517"
+        ],
+        "spl_set_id": [
+          "d836ae7e-fdbf-4dcb-a90d-ede1dcbc3e67"
+        ],
+        "nui": [
+          "N0000175935",
+          "M0028311",
+          "N0000182141",
+          "N0000190114",
+          "N0000185503"
+        ],
+        "pharm_class_epc": [
+          "Macrolide Antimicrobial [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Macrolides [CS]"
+        ],
+        "pharm_class_moa": [
+          "Cytochrome P450 3A4 Inhibitors [MoA]",
+          "Cytochrome P450 3A Inhibitors [MoA]",
+          "P-Glycoprotein Inhibitors [MoA]"
+        ],
+        "unii": [
+          "H1250JIK0A"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "TABLET, FILM COATED",
+      "spl_id": "5b9cdd90-5ec7-dd57-e063-6294a90a9d09",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20120725",
+      "product_id": "85766-203_5b9cdd90-5ec7-dd57-e063-6294a90a9d09",
+      "application_number": "ANDA065489",
+      "brand_name_base": "Clarithromycin",
+      "pharm_class": [
+        "Cytochrome P450 3A Inhibitors [MoA]",
+        "Cytochrome P450 3A4 Inhibitors [MoA]",
+        "Macrolide Antimicrobial [EPC]",
+        "Macrolides [CS]",
+        "P-Glycoprotein Inhibitors [MoA]"
+      ]
+    },
+    {
+      "product_ndc": "85534-0079",
+      "generic_name": "Cephalexin",
+      "labeler_name": "HAWAII REPACK, INC.",
+      "brand_name": "Cephalexin",
+      "active_ingredients": [
+        {
+          "name": "CEPHALEXIN",
+          "strength": "750 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "85534-0079-0",
+          "description": "1 CAPSULE in 1 BOTTLE (85534-0079-0)",
+          "marketing_start_date": "20260713",
+          "sample": false
+        },
+        {
+          "package_ndc": "85534-0079-1",
+          "description": "14 CAPSULE in 1 BOTTLE (85534-0079-1)",
+          "marketing_start_date": "20260713",
+          "sample": false
+        },
+        {
+          "package_ndc": "85534-0079-2",
+          "description": "20 CAPSULE in 1 BOTTLE (85534-0079-2)",
+          "marketing_start_date": "20260713",
+          "sample": false
+        },
+        {
+          "package_ndc": "85534-0079-3",
+          "description": "30 CAPSULE in 1 BOTTLE (85534-0079-3)",
+          "marketing_start_date": "20260713",
+          "sample": false
+        },
+        {
+          "package_ndc": "85534-0079-4",
+          "description": "100 CAPSULE in 1 BOTTLE (85534-0079-4)",
+          "marketing_start_date": "20260713",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "HAWAII REPACK, INC."
+        ],
+        "rxcui": [
+          "309112",
+          "309114",
+          "637173",
+          "645617"
+        ],
+        "spl_set_id": [
+          "d54abc0a-3c8f-4f02-bd55-406f0c5b925a"
+        ],
+        "unii": [
+          "OBN7UDS42Y"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "CAPSULE",
+      "spl_id": "594fc72c-e49f-205e-e063-6294a90a51c9",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20120604",
+      "product_id": "85534-0079_594fc72c-e49f-205e-e063-6294a90a51c9",
+      "application_number": "ANDA090836",
+      "brand_name_base": "Cephalexin",
+      "pharm_class": [
+        "Cephalosporin Antibacterial [EPC]",
+        "Cephalosporins [CS]"
+      ]
+    },
+    {
+      "product_ndc": "84148-020",
+      "generic_name": "Sunscreen SPF 50",
+      "labeler_name": "Guangzhou Ariel Biotech Co., Ltd.",
+      "brand_name": "Sunscreen SPF 50",
+      "active_ingredients": [
+        {
+          "name": "BUTYL METHOXYDIBENZOYLMETHANE",
+          "strength": "3 g/100g"
+        },
+        {
+          "name": "TITANIUM DIOXIDE",
+          "strength": "1 g/100g"
+        },
+        {
+          "name": "ETHYLHEXYL METHOXYCINNAMATE",
+          "strength": "7.5 g/100g"
+        },
+        {
+          "name": "ETHYLHEXYL SALICYLATE",
+          "strength": "3 g/100g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "84148-020-01",
+          "description": "50 g in 1 BOTTLE (84148-020-01)",
+          "marketing_start_date": "20260325",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Guangzhou Ariel Biotech Co., Ltd."
+        ],
+        "spl_set_id": [
+          "4dd05620-30a3-9cea-e063-6294a90af18b"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "G63QQF2NOX",
+          "15FIX9V2JP",
+          "4Y5P7MUD51",
+          "4X49Y0596W"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "CREAM",
+      "spl_id": "4dd05631-9955-4a36-e063-6394a90acf8c",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "CUTANEOUS"
+      ],
+      "marketing_start_date": "20260325",
+      "product_id": "84148-020_4dd05631-9955-4a36-e063-6394a90acf8c",
+      "application_number": "M020",
+      "brand_name_base": "Sunscreen SPF 50"
+    },
+    {
+      "product_ndc": "84289-356",
+      "generic_name": "Aspirin",
+      "labeler_name": "PHARMAMED USA INC",
+      "brand_name": "Aspirin 81mg Adult Low Dose",
+      "active_ingredients": [
+        {
+          "name": "ASPIRIN",
+          "strength": "81 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "84289-356-12",
+          "description": "120 TABLET, DELAYED RELEASE in 1 BOTTLE, PLASTIC (84289-356-12)",
+          "marketing_start_date": "20241001",
+          "sample": true
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "PHARMAMED USA INC"
+        ],
+        "rxcui": [
+          "308416"
+        ],
+        "spl_set_id": [
+          "1b2e6566-cb7c-7a7d-e063-6394a90af97c"
+        ],
+        "upc": [
+          "0860011951216"
+        ],
+        "nui": [
+          "N0000000160",
+          "N0000008836",
+          "M0001335",
+          "N0000175722",
+          "N0000175578",
+          "N0000008832"
+        ],
+        "pharm_class_moa": [
+          "Cyclooxygenase Inhibitors [MoA]"
+        ],
+        "pharm_class_pe": [
+          "Decreased Prostaglandin Production [PE]",
+          "Decreased Platelet Aggregation [PE]"
+        ],
+        "pharm_class_cs": [
+          "Anti-Inflammatory Agents, Non-Steroidal [CS]"
+        ],
+        "pharm_class_epc": [
+          "Nonsteroidal Anti-inflammatory Drug [EPC]",
+          "Platelet Aggregation Inhibitor [EPC]"
+        ],
+        "unii": [
+          "R16CO5Y76E"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "TABLET, DELAYED RELEASE",
+      "spl_id": "603047a9-1804-8ee3-e063-6394a90a437c",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20241001",
+      "product_id": "84289-356_603047a9-1804-8ee3-e063-6394a90a437c",
+      "application_number": "505G(a)(3)",
+      "brand_name_base": "Aspirin 81mg Adult Low Dose",
+      "pharm_class": [
+        "Anti-Inflammatory Agents",
+        "Non-Steroidal [CS]",
+        "Cyclooxygenase Inhibitors [MoA]",
+        "Decreased Platelet Aggregation [PE]",
+        "Decreased Prostaglandin Production [PE]",
+        "Nonsteroidal Anti-inflammatory Drug [EPC]",
+        "Platelet Aggregation Inhibitor [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "84438-905",
+      "generic_name": "Avobenzone, Octinoxate, Octisalate, Oxybenzone",
+      "labeler_name": "Bitchstix, LLC",
+      "brand_name": "Bitchstix Eucalyptus Mint SPF 30 Sunscreen Lip Balm SPF 30",
+      "brand_name_suffix": "SPF 30",
+      "active_ingredients": [
+        {
+          "name": "OCTINOXATE",
+          "strength": "7.5 g/100g"
+        },
+        {
+          "name": "OXYBENZONE",
+          "strength": "4 g/100g"
+        },
+        {
+          "name": "AVOBENZONE",
+          "strength": "3 g/100g"
+        },
+        {
+          "name": "OCTISALATE",
+          "strength": "5 g/100g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "84438-905-01",
+          "description": "4.25 g in 1 TUBE (84438-905-01)",
+          "marketing_start_date": "20211026",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Bitchstix, LLC"
+        ],
+        "spl_set_id": [
+          "1d764eb8-a0a7-d034-e063-6394a90aef24"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "4Y5P7MUD51",
+          "95OOS7VE0Y",
+          "G63QQF2NOX",
+          "4X49Y0596W"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "STICK",
+      "spl_id": "1d765613-c5ac-ce1d-e063-6294a90a9b3b",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20211026",
+      "product_id": "84438-905_1d765613-c5ac-ce1d-e063-6294a90a9b3b",
+      "application_number": "M020",
+      "brand_name_base": "Bitchstix Eucalyptus Mint SPF 30 Sunscreen Lip Balm"
+    },
+    {
+      "product_ndc": "84549-117",
+      "generic_name": "FLUOROURACIL",
+      "labeler_name": "ProPharma Distribution",
+      "brand_name": "Fluorouracil",
+      "active_ingredients": [
+        {
+          "name": "FLUOROURACIL",
+          "strength": "50 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "84549-117-10",
+          "description": "10 mL in 1 VIAL, SINGLE-DOSE (84549-117-10)",
+          "marketing_start_date": "20251010",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "ProPharma Distribution"
+        ],
+        "rxcui": [
+          "1791701"
+        ],
+        "spl_set_id": [
+          "43057fcd-1f87-cc1a-e063-6294a90a8d24"
+        ],
+        "nui": [
+          "N0000000233",
+          "N0000175595"
+        ],
+        "pharm_class_moa": [
+          "Nucleic Acid Synthesis Inhibitors [MoA]"
+        ],
+        "pharm_class_epc": [
+          "Nucleoside Metabolic Inhibitor [EPC]"
+        ],
+        "unii": [
+          "U3P01618RT"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "INJECTION, SOLUTION",
+      "spl_id": "43057fcd-1f86-cc1a-e063-6294a90a8d24",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "INTRAVENOUS"
+      ],
+      "marketing_start_date": "20170102",
+      "product_id": "84549-117_43057fcd-1f86-cc1a-e063-6294a90a8d24",
+      "application_number": "ANDA040279",
+      "brand_name_base": "Fluorouracil",
+      "pharm_class": [
+        "Nucleic Acid Synthesis Inhibitors [MoA]",
+        "Nucleoside Metabolic Inhibitor [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "84661-522",
+      "generic_name": "AVOBENZONE, OCTISALATE, OCTOCRYLENE",
+      "labeler_name": "SUNPLUS SKIN CARE LLC",
+      "brand_name": "SunPlus SPF 30 Everyday Inspired Broad Spectrum Sunscreen",
+      "active_ingredients": [
+        {
+          "name": "AVOBENZONE",
+          "strength": "30 mg/mL"
+        },
+        {
+          "name": "OCTISALATE",
+          "strength": "50 mg/mL"
+        },
+        {
+          "name": "OCTOCRYLENE",
+          "strength": "100 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "84661-522-00",
+          "description": "177 mL in 1 CAN (84661-522-00)",
+          "marketing_start_date": "20240805",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "SUNPLUS SKIN CARE LLC"
+        ],
+        "spl_set_id": [
+          "fcae486a-5ea8-4f33-98bf-ec68a13d6b8a"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0860003289938"
+        ],
+        "unii": [
+          "G63QQF2NOX",
+          "4X49Y0596W",
+          "5A68WGF6WM"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LIQUID",
+      "spl_id": "1fb54d9a-11ce-c9a4-e063-6294a90a39bd",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20240805",
+      "product_id": "84661-522_1fb54d9a-11ce-c9a4-e063-6294a90a39bd",
+      "application_number": "M020",
+      "brand_name_base": "SunPlus SPF 30 Everyday Inspired Broad Spectrum Sunscreen"
+    },
+    {
+      "product_ndc": "84768-511",
+      "generic_name": "zopapogene imadenovec",
+      "labeler_name": "Precigen, Inc.",
+      "brand_name": "PAPZIMEOS",
+      "active_ingredients": [
+        {
+          "name": "ZOPAPOGENE IMADENOVEC",
+          "strength": "500000000000 {VP}/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "84768-511-01",
+          "description": "1 POUCH in 1 CARTON (84768-511-01)  / 1 VIAL in 1 POUCH / 1 mL in 1 VIAL",
+          "marketing_start_date": "20250915",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Precigen, Inc."
+        ],
+        "rxcui": [
+          "2723367",
+          "2723374"
+        ],
+        "spl_set_id": [
+          "103db7f1-8540-4bea-935e-217d69e7aa01"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "C525BYS7TP"
+        ]
+      },
+      "marketing_category": "BLA",
+      "dosage_form": "INJECTION, SUSPENSION",
+      "spl_id": "f1d461da-c962-444c-898a-c0c0aaca9faf",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "SUBCUTANEOUS"
+      ],
+      "marketing_start_date": "20250915",
+      "product_id": "84768-511_f1d461da-c962-444c-898a-c0c0aaca9faf",
+      "application_number": "BLA125832",
+      "brand_name_base": "PAPZIMEOS"
+    },
+    {
+      "product_ndc": "84989-027",
+      "generic_name": "GLYCERIN",
+      "labeler_name": "Shantou Ximonth Biotechnology Co., Ltd.",
+      "brand_name": "XIMONTH Foot Shoe Deodorizer",
+      "active_ingredients": [
+        {
+          "name": "MENTHA ARVENSIS LEAF OIL",
+          "strength": ".2 mg/100mg"
+        },
+        {
+          "name": "EUCALYPTUS GLOBULUS LEAF OIL",
+          "strength": ".2 mg/100mg"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "84989-027-01",
+          "description": "100 mg in 1 BOTTLE, PLASTIC (84989-027-01)",
+          "marketing_start_date": "20260613",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Shantou Ximonth Biotechnology Co., Ltd."
+        ],
+        "spl_set_id": [
+          "541d9ce9-62ad-847e-e063-6394a90a55e0"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "1AEY1M553N",
+          "2R04ONI662"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LIQUID",
+      "spl_id": "541d9ce9-62ae-847e-e063-6394a90a55e0",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20260613",
+      "product_id": "84989-027_541d9ce9-62ae-847e-e063-6394a90a55e0",
+      "application_number": "M016",
+      "brand_name_base": "XIMONTH Foot Shoe Deodorizer"
+    },
+    {
+      "product_ndc": "85114-1021",
+      "generic_name": "Petrolatum",
+      "labeler_name": "UMENDRA LIFE SCIENCES PRIVATE LIMITED",
+      "brand_name": "Baby Petrolatum Jelly",
+      "active_ingredients": [
+        {
+          "name": "PETROLATUM",
+          "strength": "99.9 g/100g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "85114-1021-3",
+          "description": "226 g in 1 JAR (85114-1021-3)",
+          "marketing_start_date": "20161011",
+          "sample": false
+        },
+        {
+          "package_ndc": "85114-1021-5",
+          "description": "368 g in 1 JAR (85114-1021-5)",
+          "marketing_start_date": "20161011",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "UMENDRA LIFE SCIENCES PRIVATE LIMITED"
+        ],
+        "rxcui": [
+          "1148414"
+        ],
+        "spl_set_id": [
+          "607c16f7-4f48-fd38-e063-6394a90a4b9b"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "4T6H12BN9U"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "JELLY",
+      "spl_id": "607c1701-fe99-fe3a-e063-6394a90aff9b",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20161011",
+      "product_id": "85114-1021_607c1701-fe99-fe3a-e063-6394a90aff9b",
+      "application_number": "M016",
+      "brand_name_base": "Baby Petrolatum Jelly"
+    },
+    {
+      "product_ndc": "85212-0033",
+      "generic_name": "Arthcal TURMERIC NIGHT WRAPPING MASK",
+      "labeler_name": "Beijing JUNGE Technology Co., Ltd.",
+      "brand_name": "Arthcal TURMERIC NIGHT WRAPPING MASK",
+      "active_ingredients": [
+        {
+          "name": "CURCUMA LONGA WHOLE",
+          "strength": "5 g/100mL"
+        },
+        {
+          "name": "HYDROLYSED BOVINE COLLAGEN (ENZYMATIC",
+          "strength": "5 g/100mL"
+        },
+        {
+          "name": "2000-5000 MW)"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "85212-0033-1",
+          "description": "75 mL in 1 CONTAINER (85212-0033-1)",
+          "marketing_start_date": "20250101",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20261231",
+      "openfda": {
+        "manufacturer_name": [
+          "Beijing JUNGE Technology Co., Ltd."
+        ],
+        "spl_set_id": [
+          "33fbb589-8267-6c8d-e063-6394a90a0922"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "W5488JUO8U"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "GEL",
+      "spl_id": "33fbb589-8268-6c8d-e063-6394a90a0922",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "EXTRACORPOREAL"
+      ],
+      "marketing_start_date": "20250101",
+      "product_id": "85212-0033_33fbb589-8268-6c8d-e063-6394a90a0922",
+      "application_number": "505G(a)(3)",
+      "brand_name_base": "Arthcal TURMERIC NIGHT WRAPPING MASK"
+    },
+    {
+      "product_ndc": "85248-195",
+      "generic_name": "Salicylic acid 20% SKIN TAG REMOVER",
+      "labeler_name": "Jiangxi Yudexi Pharmaceutical Co., LTD .",
+      "brand_name": "Ouamvh SKIN TAG REMOVER",
+      "active_ingredients": [
+        {
+          "name": "SALICYLIC ACID",
+          "strength": "20 g/100mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "85248-195-01",
+          "description": "32 mL in 1 BOTTLE (85248-195-01)",
+          "marketing_start_date": "20260429",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Jiangxi Yudexi Pharmaceutical Co., LTD ."
+        ],
+        "rxcui": [
+          "247990"
+        ],
+        "spl_set_id": [
+          "50915164-112a-bf71-e063-6294a90a0754"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "O414PZ4LPZ"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LIQUID",
+      "spl_id": "5f9456b8-8ff6-bf36-e063-6294a90a2f7a",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20260429",
+      "product_id": "85248-195_5f9456b8-8ff6-bf36-e063-6294a90a2f7a",
+      "application_number": "M028",
+      "brand_name_base": "Ouamvh SKIN TAG REMOVER"
+    },
+    {
+      "product_ndc": "85333-004",
+      "generic_name": "Nicotine Patches",
+      "labeler_name": "Zhejiang FTA Shengzuozhi Biotechnology Co., LTD",
+      "brand_name": "Nicotine Patches",
+      "active_ingredients": [
+        {
+          "name": "NICOTINE",
+          "strength": "14 mg/14mg"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "85333-004-02",
+          "description": "14 PATCH in 1 BOX (85333-004-02)  / 14 mg in 1 PATCH",
+          "marketing_start_date": "20260318",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Zhejiang FTA Shengzuozhi Biotechnology Co., LTD"
+        ],
+        "rxcui": [
+          "198029"
+        ],
+        "spl_set_id": [
+          "4d4427b0-25c3-ddf6-e063-6394a90a6153"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "nui": [
+          "N0000175706",
+          "M0014836"
+        ],
+        "pharm_class_epc": [
+          "Cholinergic Nicotinic Agonist [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Nicotine [CS]"
+        ],
+        "unii": [
+          "6M3C89ZY6R"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "PATCH",
+      "spl_id": "4d4427b0-25c4-ddf6-e063-6394a90a6153",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TRANSDERMAL"
+      ],
+      "marketing_start_date": "20260318",
+      "product_id": "85333-004_4d4427b0-25c4-ddf6-e063-6394a90a6153",
+      "application_number": "M016",
+      "brand_name_base": "Nicotine Patches",
+      "pharm_class": [
+        "Cholinergic Nicotinic Agonist [EPC]",
+        "Nicotine [CS]"
+      ]
+    },
+    {
+      "product_ndc": "85410-040",
+      "generic_name": "Mantra Sleep Aid Wild Cherry",
+      "labeler_name": "MOREMED INC.",
+      "brand_name": "Mantra",
+      "active_ingredients": [
+        {
+          "name": "DIPHENHYDRAMINE HCL",
+          "strength": "50 mg/g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "85410-040-02",
+          "description": "24 g in 1 POUCH (85410-040-02)",
+          "marketing_start_date": "20260501",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "MOREMED INC."
+        ],
+        "spl_set_id": [
+          "316d11fe-a173-a1dd-e063-6394a90af499"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0385410000001"
+        ],
+        "unii": [
+          "TC2D6JAD40"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "SOLUTION",
+      "spl_id": "5e735dc7-aaa4-27c1-e063-6394a90a3397",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20260501",
+      "product_id": "85410-040_5e735dc7-aaa4-27c1-e063-6394a90a3397",
+      "application_number": "M010",
+      "brand_name_base": "Mantra",
+      "pharm_class": [
+        "Histamine H1 Receptor Antagonists [MoA]",
+        "Histamine-1 Receptor Antagonist [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "85479-208",
+      "generic_name": "Zinc Oxide",
+      "labeler_name": "SKINPLUSBYOROYO LLC",
+      "brand_name": "Daily Skin Protection Sunscreen Tinted",
+      "active_ingredients": [
+        {
+          "name": "ZINC OXIDE",
+          "strength": "160 mg/g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "85479-208-50",
+          "description": "50 g in 1 BOTTLE, PUMP (85479-208-50)",
+          "marketing_start_date": "20250421",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "SKINPLUSBYOROYO LLC"
+        ],
+        "spl_set_id": [
+          "35aa194a-9a2e-2b5f-e063-6294a90a9877"
+        ],
+        "unii": [
+          "SOI2LOH54Z"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "CREAM",
+      "spl_id": "46019a32-d28b-37b6-e063-6294a90a293c",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20250421",
+      "product_id": "85479-208_46019a32-d28b-37b6-e063-6294a90a293c",
+      "application_number": "M020",
+      "brand_name_base": "Daily Skin Protection Sunscreen Tinted"
+    },
+    {
+      "product_ndc": "98132-229",
+      "generic_name": "Titanium Dioxide",
+      "labeler_name": "Orveon Global US LLC",
+      "brand_name": "bareMinerals BAREPRO Performance Wear Liquid Foundation Broad Spectrum SPF 20 Truffle 29",
+      "brand_name_suffix": "Truffle 29",
+      "active_ingredients": [
+        {
+          "name": "TITANIUM DIOXIDE",
+          "strength": "33.2 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "98132-229-03",
+          "description": "1 BOTTLE, GLASS in 1 CARTON (98132-229-03)  / 3 mL in 1 BOTTLE, GLASS",
+          "marketing_start_date": "20170801",
+          "sample": false
+        },
+        {
+          "package_ndc": "98132-229-30",
+          "description": "1 BOTTLE, GLASS in 1 CARTON (98132-229-30)  / 30 mL in 1 BOTTLE, GLASS",
+          "marketing_start_date": "20170801",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Orveon Global US LLC"
+        ],
+        "spl_set_id": [
+          "29738578-6681-476e-8660-7219f58e8fa0"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "15FIX9V2JP"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LIQUID",
+      "spl_id": "0c6aa8f4-c51c-10bf-e063-6394a90a59e5",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20170801",
+      "product_id": "98132-229_0c6aa8f4-c51c-10bf-e063-6394a90a59e5",
+      "application_number": "M020",
+      "brand_name_base": "bareMinerals BAREPRO Performance Wear Liquid Foundation Broad Spectrum SPF 20"
+    },
+    {
+      "product_ndc": "0023-1111",
+      "generic_name": "botulinum toxin type A",
+      "labeler_name": "Allergan, Inc.",
+      "active_ingredients": [
+        {
+          "name": "BOTULINUM TOXIN TYPE A",
+          "strength": "1 mg/mg"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "0023-1111-99",
+          "description": "1 VIAL, GLASS in 1 CYLINDER (0023-1111-99)  / 17.5 mg in 1 VIAL, GLASS",
+          "marketing_start_date": "29-FEB-24"
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "BULK INGREDIENT",
+      "dosage_form": "LIQUID",
+      "spl_id": "82a2e3fc-3b5e-4277-bc5f-6450fabd6823",
+      "product_type": "BULK INGREDIENT",
+      "marketing_start_date": "20240229",
+      "product_id": "0023-1111_82a2e3fc-3b5e-4277-bc5f-6450fabd6823",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "0280-0004",
+      "generic_name": "dextromethorphan hydrobromide, doxylamine succinate, acetaminophen, phenylephrine hydrochloride",
+      "labeler_name": "Bayer HealthCare LLC.",
+      "active_ingredients": [
+        {
+          "name": "DOXYLAMINE SUCCINATE",
+          "strength": "6.25 mg/1"
+        },
+        {
+          "name": "ACETAMINOPHEN",
+          "strength": "325 mg/1"
+        },
+        {
+          "name": "DEXTROMETHORPHAN HYDROBROMIDE",
+          "strength": "10 mg/1"
+        },
+        {
+          "name": "PHENYLEPHRINE HYDROCHLORIDE",
+          "strength": "5 mg/1"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "0280-0004-01",
+          "description": "7000 CAPSULE in 1 BAG (0280-0004-01)",
+          "marketing_start_date": "14-JAN-20"
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "DRUG FOR FURTHER PROCESSING",
+      "dosage_form": "CAPSULE",
+      "spl_id": "45371bc6-b83e-a96d-e063-6294a90a7c40",
+      "product_type": "DRUG FOR FURTHER PROCESSING",
+      "marketing_start_date": "20200114",
+      "product_id": "0280-0004_45371bc6-b83e-a96d-e063-6294a90a7c40",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "85803-001",
+      "generic_name": "Titanium Dioxide, Zinc Oxide",
+      "labeler_name": "Yepoda USA Inc.",
+      "brand_name": "The Dewy Day N1c",
+      "brand_name_suffix": "N1c",
+      "active_ingredients": [
+        {
+          "name": "TITANIUM DIOXIDE",
+          "strength": "36.9 mg/g"
+        },
+        {
+          "name": "ZINC OXIDE",
+          "strength": "95 mg/g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "85803-001-01",
+          "description": "14 g in 1 JAR (85803-001-01)",
+          "marketing_start_date": "20261201",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LOTION",
+      "spl_id": "5826434c-8e03-d8bc-e063-6294a90a327c",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20261201",
+      "product_id": "85803-001_5826434c-8e03-d8bc-e063-6294a90a327c",
+      "application_number": "M020",
+      "brand_name_base": "The Dewy Day"
+    },
+    {
+      "product_ndc": "85817-009",
+      "generic_name": "Toenail Fungus Treatment Liquid",
+      "labeler_name": "Guangzhou Qiexiran Cosmetics Co., Ltd.",
+      "brand_name": "Tobcharm Toenail Fungus Treatment Liquid",
+      "active_ingredients": [
+        {
+          "name": "MISOPROSTOL",
+          "strength": "10 g/100mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "85817-009-01",
+          "description": "30 mL in 1 BOTTLE (85817-009-01)",
+          "marketing_start_date": "20251215",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20261231",
+      "openfda": {
+        "manufacturer_name": [
+          "Guangzhou Qiexiran Cosmetics Co., Ltd."
+        ],
+        "spl_set_id": [
+          "45f92be2-0677-5989-e063-6394a90af280"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "nui": [
+          "N0000175785",
+          "M0017811"
+        ],
+        "pharm_class_epc": [
+          "Prostaglandin E1 Analog [EPC]"
+        ],
+        "pharm_class_cs": [
+          "Prostaglandins E, Synthetic [CS]"
+        ],
+        "unii": [
+          "0E43V0BB57"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LIQUID",
+      "spl_id": "45f92be2-0678-5989-e063-6394a90af280",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20251215",
+      "product_id": "85817-009_45f92be2-0678-5989-e063-6394a90af280",
+      "application_number": "M005",
+      "brand_name_base": "Tobcharm Toenail Fungus Treatment Liquid",
+      "pharm_class": [
+        "Prostaglandin E1 Analog [EPC]",
+        "Prostaglandins E",
+        "Synthetic [CS]"
+      ]
+    },
+    {
+      "product_ndc": "85962-002",
+      "generic_name": "Avobenzone, Octinoxate, Octocrylene",
+      "labeler_name": "Pelotan LLC",
+      "brand_name": "Pelotan Sunscreen Broad Spectrum SPF 30",
+      "active_ingredients": [
+        {
+          "name": "OCTOCRYLENE",
+          "strength": "100 mg/mL"
+        },
+        {
+          "name": "OCTINOXATE",
+          "strength": "75 mg/mL"
+        },
+        {
+          "name": "AVOBENZONE",
+          "strength": "30 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "85962-002-01",
+          "description": "1 BOTTLE, WITH APPLICATOR in 1 CARTON (85962-002-01)  / 177 mL in 1 BOTTLE, WITH APPLICATOR",
+          "marketing_start_date": "20250723",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20261231",
+      "openfda": {
+        "manufacturer_name": [
+          "Pelotan LLC"
+        ],
+        "spl_set_id": [
+          "3aa0799b-0790-2476-e063-6294a90a8bcc"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "5A68WGF6WM",
+          "4Y5P7MUD51",
+          "G63QQF2NOX"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "STICK",
+      "spl_id": "3aa05e04-f53f-c339-e063-6394a90a2bdd",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20250723",
+      "product_id": "85962-002_3aa05e04-f53f-c339-e063-6394a90a2bdd",
+      "application_number": "M020",
+      "brand_name_base": "Pelotan Sunscreen Broad Spectrum SPF 30"
+    },
+    {
+      "product_ndc": "0904-7057",
+      "generic_name": "Methocarbamol",
+      "labeler_name": "Major Pharmaceuticals",
+      "brand_name": "Methocarbamol",
+      "active_ingredients": [
+        {
+          "name": "METHOCARBAMOL",
+          "strength": "500 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "0904-7057-61",
+          "description": "100 BLISTER PACK in 1 CARTON (0904-7057-61)  / 1 TABLET in 1 BLISTER PACK",
+          "marketing_start_date": "20171215",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Major Pharmaceuticals"
+        ],
+        "rxcui": [
+          "197943",
+          "197944"
+        ],
+        "spl_set_id": [
+          "2df34fa7-9cdc-4be4-ac6f-577122462606"
+        ],
+        "nui": [
+          "N0000175730",
+          "N0000175737"
+        ],
+        "pharm_class_pe": [
+          "Centrally-mediated Muscle Relaxation [PE]"
+        ],
+        "pharm_class_epc": [
+          "Muscle Relaxant [EPC]"
+        ],
+        "unii": [
+          "125OD7737X"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "TABLET",
+      "spl_id": "c3494126-0814-49ac-818e-54bee8f6b4a0",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20171215",
+      "product_id": "0904-7057_c3494126-0814-49ac-818e-54bee8f6b4a0",
+      "application_number": "ANDA086988",
+      "brand_name_base": "Methocarbamol",
+      "pharm_class": [
+        "Centrally-mediated Muscle Relaxation [PE]",
+        "Muscle Relaxant [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "0456-2407",
+      "generic_name": "Asenapine Maleate",
+      "labeler_name": "Allergan, Inc.",
+      "active_ingredients": [
+        {
+          "name": "ASENAPINE MALEATE",
+          "strength": "5 mg/1"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "0456-2407-00",
+          "description": "2700 BLISTER PACK in 1 DRUM (0456-2407-00)  / 10 TABLET in 1 BLISTER PACK",
+          "marketing_start_date": "30-SEP-13"
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "DRUG FOR FURTHER PROCESSING",
+      "dosage_form": "TABLET",
+      "spl_id": "f893e67e-9a44-4472-b086-68d263775df2",
+      "product_type": "DRUG FOR FURTHER PROCESSING",
+      "marketing_start_date": "20130930",
+      "product_id": "0456-2407_f893e67e-9a44-4472-b086-68d263775df2",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "10267-5808",
+      "generic_name": "Acetaminophen, Caffeine",
+      "labeler_name": "Contract Pharmacal Corp.",
+      "active_ingredients": [
+        {
+          "name": "ACETAMINOPHEN",
+          "strength": "500 mg/1"
+        },
+        {
+          "name": "CAFFEINE",
+          "strength": "75 mg/1"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "10267-5808-3",
+          "description": "38 TABLET, FILM COATED in 1 BOTTLE (10267-5808-3)",
+          "marketing_start_date": "10-OCT-24"
+        },
+        {
+          "package_ndc": "10267-5808-8",
+          "description": "14 TABLET, FILM COATED in 1 BLISTER PACK (10267-5808-8)",
+          "marketing_start_date": "10-OCT-24"
+        }
+      ],
+      "listing_expiration_date": "20261231",
+      "openfda": {},
+      "marketing_category": "DRUG FOR FURTHER PROCESSING",
+      "dosage_form": "TABLET, FILM COATED",
+      "spl_id": "13b5a9fa-0447-3e86-e063-6294a90a6294",
+      "product_type": "DRUG FOR FURTHER PROCESSING",
+      "marketing_start_date": "20241010",
+      "product_id": "10267-5808_13b5a9fa-0447-3e86-e063-6294a90a6294",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "87119-001",
+      "generic_name": "Aluminum Chlorohydrate",
+      "labeler_name": "MDS GLOBAL FZE",
+      "brand_name": "MDS Roll-On Anti-Perspirant",
+      "active_ingredients": [
+        {
+          "name": "ALUMINUM CHLOROHYDRATE ANHYDROUS",
+          "strength": "15.4 g/100mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "87119-001-01",
+          "description": "50 mL in 1 BOTTLE (87119-001-01)",
+          "marketing_start_date": "20250923",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20261231",
+      "openfda": {
+        "manufacturer_name": [
+          "MDS GLOBAL FZE"
+        ],
+        "spl_set_id": [
+          "501eedce-9dcc-4def-ba5b-e97cad0e1e76"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "407PSC3OC7"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "CREAM",
+      "spl_id": "4340f1c6-a2eb-b885-e063-6394a90a0cae",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20250923",
+      "product_id": "87119-001_4340f1c6-a2eb-b885-e063-6394a90a0cae",
+      "application_number": "M019",
+      "brand_name_base": "MDS Roll-On Anti-Perspirant"
+    },
+    {
+      "product_ndc": "0904-7162",
+      "generic_name": "Metformin Hydrochloride",
+      "labeler_name": "Major Pharmaceuticals",
+      "brand_name": "Metformin Hydrochloride",
+      "active_ingredients": [
+        {
+          "name": "METFORMIN HYDROCHLORIDE",
+          "strength": "500 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "0904-7162-61",
+          "description": "100 BLISTER PACK in 1 CARTON (0904-7162-61)  / 1 TABLET in 1 BLISTER PACK",
+          "marketing_start_date": "20190626",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Major Pharmaceuticals"
+        ],
+        "rxcui": [
+          "861004",
+          "861007",
+          "861010"
+        ],
+        "spl_set_id": [
+          "5e783025-bf6d-465e-bf58-bcd253afad2c"
+        ],
+        "unii": [
+          "786Z46389E"
+        ]
+      },
+      "marketing_category": "ANDA",
+      "dosage_form": "TABLET",
+      "spl_id": "0bd2df04-cc80-405a-a0a9-05a627225d73",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20190626",
+      "product_id": "0904-7162_0bd2df04-cc80-405a-a0a9-05a627225d73",
+      "application_number": "ANDA090564",
+      "brand_name_base": "Metformin Hydrochloride",
+      "pharm_class": [
+        "Biguanide [EPC]",
+        "Biguanides [CS]"
+      ]
+    },
+    {
+      "product_ndc": "87298-013",
+      "generic_name": "Undecylenic acid",
+      "labeler_name": "Guangzhou Hechuang Commercial Service Co.,Ltd.",
+      "brand_name": "FUNGAL NAIL PATCHES",
+      "active_ingredients": [
+        {
+          "name": "UNDECYLENIC ACID",
+          "strength": "25 g/100g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "87298-013-01",
+          "description": "32 g in 1 PATCH (87298-013-01)",
+          "marketing_start_date": "20260103",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Guangzhou Hechuang Commercial Service Co.,Ltd."
+        ],
+        "rxcui": [
+          "2730150"
+        ],
+        "spl_set_id": [
+          "477c971d-829f-5040-e063-6394a90a41e4"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "K3D86KJ24N"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "PATCH",
+      "spl_id": "477c971d-82a0-5040-e063-6394a90a41e4",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "CUTANEOUS",
+        "EXTRACORPOREAL",
+        "PERCUTANEOUS"
+      ],
+      "marketing_start_date": "20260103",
+      "product_id": "87298-013_477c971d-82a0-5040-e063-6394a90a41e4",
+      "application_number": "M005",
+      "brand_name_base": "FUNGAL NAIL PATCHES"
+    },
+    {
+      "product_ndc": "87408-026",
+      "generic_name": "Fungal Nail Renewal",
+      "labeler_name": "Guangzhou Jingliang Cosmetics Co., Ltd.",
+      "brand_name": "YEARCHOICE Fungal Nail Renewal",
+      "active_ingredients": [
+        {
+          "name": "UNDECYLENIC ACID",
+          "strength": "25 g/100mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "87408-026-01",
+          "description": "2 BOTTLE in 1 CARTON (87408-026-01)  / 15 mL in 1 BOTTLE",
+          "marketing_start_date": "20260708",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Guangzhou Jingliang Cosmetics Co., Ltd."
+        ],
+        "rxcui": [
+          "998329"
+        ],
+        "spl_set_id": [
+          "561b650d-028c-687c-e063-6394a90a166a"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "K3D86KJ24N"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LIQUID",
+      "spl_id": "561b6518-085b-5a45-e063-6394a90ae1bb",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20260708",
+      "product_id": "87408-026_561b6518-085b-5a45-e063-6394a90ae1bb",
+      "application_number": "M005",
+      "brand_name_base": "YEARCHOICE Fungal Nail Renewal"
+    },
+    {
+      "product_ndc": "87512-005",
+      "generic_name": "MENTHOL, UNSPECIFIED FORM",
+      "labeler_name": "Yantai Aien Biotechnology Co., Ltd.",
+      "brand_name": "Topical Hemorrhoid Relief Gel",
+      "active_ingredients": [
+        {
+          "name": "MENTHOL, UNSPECIFIED FORM",
+          "strength": ".1 g/100g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "87512-005-01",
+          "description": "15 g in 1 TUBE (87512-005-01)",
+          "marketing_start_date": "20260320",
+          "sample": false
+        },
+        {
+          "package_ndc": "87512-005-02",
+          "description": "30 g in 1 TUBE (87512-005-02)",
+          "marketing_start_date": "20260320",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Yantai Aien Biotechnology Co., Ltd."
+        ],
+        "rxcui": [
+          "2739217"
+        ],
+        "spl_set_id": [
+          "4d6e6667-ab1c-de7c-e063-6294a90a0b9b"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "L7T10EIP3A"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "GEL",
+      "spl_id": "4d6e6667-ab1d-de7c-e063-6294a90a0b9b",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20260320",
+      "product_id": "87512-005_4d6e6667-ab1d-de7c-e063-6294a90a0b9b",
+      "application_number": "M015",
+      "brand_name_base": "Topical Hemorrhoid Relief Gel"
+    },
+    {
+      "product_ndc": "87660-104",
+      "generic_name": "Alcohol",
+      "labeler_name": "Guangdong Yanze Biotechnology Co., Ltd.",
+      "brand_name": "Hand Sanitizer",
+      "active_ingredients": [
+        {
+          "name": "ALCOHOL",
+          "strength": "6.2 mL/10mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "87660-104-01",
+          "description": "35 mL in 1 BOTTLE (87660-104-01)",
+          "marketing_start_date": "20260518",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Guangdong Yanze Biotechnology Co., Ltd."
+        ],
+        "rxcui": [
+          "1020364"
+        ],
+        "spl_set_id": [
+          "52127bdf-5085-6aa1-e063-6394a90a7496"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0810200259425",
+          "0810200259708",
+          "0810200259388"
+        ],
+        "unii": [
+          "3K9958V90M"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LIQUID",
+      "spl_id": "5bf5109b-7781-3341-e063-6394a90a9934",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20260518",
+      "product_id": "87660-104_5bf5109b-7781-3341-e063-6394a90a9934",
+      "application_number": "M003",
+      "brand_name_base": "Hand Sanitizer"
+    },
+    {
+      "product_ndc": "87786-025",
+      "generic_name": "Allantoin 1% Vein Target Microneedle Patch",
+      "labeler_name": "Wenzhou Yuyuan Pharmaceutical Co., Ltd.",
+      "brand_name": "DERMFREE Vein Target Microneedle Patch",
+      "active_ingredients": [
+        {
+          "name": "DIMETHICONE",
+          "strength": "1 g/1001"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "87786-025-01",
+          "description": "7 PATCH in 1 BOX (87786-025-01)",
+          "marketing_start_date": "20260723",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Wenzhou Yuyuan Pharmaceutical Co., Ltd."
+        ],
+        "spl_set_id": [
+          "57449e29-ec46-9c30-e063-6394a90a7b4a"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "nui": [
+          "N0000010282"
+        ],
+        "pharm_class_pe": [
+          "Skin Barrier Activity [PE]"
+        ],
+        "unii": [
+          "92RU3N3Y1O"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "PATCH",
+      "spl_id": "57449e29-ec47-9c30-e063-6394a90a7b4a",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20260723",
+      "product_id": "87786-025_57449e29-ec47-9c30-e063-6394a90a7b4a",
+      "application_number": "M016",
+      "brand_name_base": "DERMFREE Vein Target Microneedle Patch",
+      "pharm_class": [
+        "Skin Barrier Activity [PE]"
+      ]
+    },
+    {
+      "product_ndc": "87929-8112",
+      "marketing_end_date": "20270809",
+      "generic_name": "water",
+      "labeler_name": "DMBIO.CO.,LTD.",
+      "brand_name": "NINA WATER (Rich anions,Alkaline Balancing Water)",
+      "active_ingredients": [
+        {
+          "name": "OXYGEN",
+          "strength": ".0029 g/100g"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "87929-8112-3",
+          "description": "1500 g in 1 PACKAGE (87929-8112-3)",
+          "marketing_start_date": "20260810",
+          "marketing_end_date": "20270809",
+          "sample": false
+        }
+      ],
+      "openfda": {
+        "manufacturer_name": [
+          "DMBIO.CO.,LTD."
+        ],
+        "spl_set_id": [
+          "58b9b24c-7014-eb45-e063-6294a90ae482"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "S88TT14065"
+        ]
+      },
+      "marketing_category": "UNAPPROVED DRUG OTHER",
+      "dosage_form": "LIQUID",
+      "spl_id": "58b9b24c-7015-eb45-e063-6294a90ae482",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20260810",
+      "product_id": "87929-8112_58b9b24c-7015-eb45-e063-6294a90ae482",
+      "brand_name_base": "NINA WATER (Rich anions,Alkaline Balancing Water)"
+    },
+    {
+      "product_ndc": "88101-001",
+      "generic_name": "Titanium Dioxide, Zinc Oxide",
+      "labeler_name": "GUANGDONG BAIWEN BIOTECHNOLOGY CO., LTD",
+      "brand_name": "Space key-SPF50 Hydrating And Soothing Mineral Sunscreen",
+      "active_ingredients": [
+        {
+          "name": "TITANIUM DIOXIDE",
+          "strength": "11.06 g/100mL"
+        },
+        {
+          "name": "ZINC OXIDE",
+          "strength": "21.01 g/100mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "88101-001-01",
+          "description": "1 BOTTLE in 1 BOX (88101-001-01)  / 35 mL in 1 BOTTLE",
+          "marketing_start_date": "20261210",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "GUANGDONG BAIWEN BIOTECHNOLOGY CO., LTD"
+        ],
+        "spl_set_id": [
+          "624619c1-2127-01e5-e063-6294a90ab499"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "15FIX9V2JP",
+          "SOI2LOH54Z"
+        ]
+      },
+      "marketing_category": "UNAPPROVED DRUG OTHER",
+      "dosage_form": "LOTION",
+      "spl_id": "624619c1-2128-01e5-e063-6294a90ab499",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20261210",
+      "product_id": "88101-001_624619c1-2128-01e5-e063-6294a90ab499",
+      "brand_name_base": "Space key-SPF50 Hydrating And Soothing Mineral Sunscreen"
+    },
+    {
+      "product_ndc": "10888-8131",
+      "generic_name": "Ergocalciferol",
+      "labeler_name": "Patheon Softgels Inc.",
+      "active_ingredients": [
+        {
+          "name": "ERGOCALCIFEROL",
+          "strength": "50000 [iU]/1"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "10888-8131-1",
+          "description": "20000 CAPSULE, LIQUID FILLED in 1 BOX (10888-8131-1)",
+          "marketing_start_date": "04-AUG-10"
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "DRUG FOR FURTHER PROCESSING",
+      "dosage_form": "CAPSULE, LIQUID FILLED",
+      "spl_id": "5689e5c0-0f43-47c9-b839-63bd94e84b69",
+      "product_type": "DRUG FOR FURTHER PROCESSING",
+      "marketing_start_date": "19781016",
+      "product_id": "10888-8131_5689e5c0-0f43-47c9-b839-63bd94e84b69",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "11014-0387",
+      "generic_name": "Testosterone Undecanoate",
+      "labeler_name": "Catalent Pharma Solutions, LLC",
+      "dea_schedule": "CIII",
+      "active_ingredients": [
+        {
+          "name": "TESTOSTERONE UNDECANOATE",
+          "strength": "237 mg/1"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "11014-0387-1",
+          "description": "1 BAG in 1 BOX (11014-0387-1)  / 5000 CAPSULE in 1 BAG",
+          "marketing_start_date": "25-AUG-14"
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "DRUG FOR FURTHER PROCESSING",
+      "dosage_form": "CAPSULE",
+      "spl_id": "4f6b2269-0eb1-88b5-e063-6294a90a216a",
+      "product_type": "DRUG FOR FURTHER PROCESSING",
+      "marketing_start_date": "20140825",
+      "product_id": "11014-0387_4f6b2269-0eb1-88b5-e063-6294a90a216a",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "11712-830",
+      "generic_name": "Succinylcholine Chloride",
+      "labeler_name": "DELMAR CHEMICALS INC",
+      "active_ingredients": [
+        {
+          "name": "SUCCINYLCHOLINE CHLORIDE",
+          "strength": "1 kg/kg"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "11712-830-01",
+          "description": "25 kg in 1 DRUM (11712-830-01)",
+          "marketing_start_date": "28-AUG-06"
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "BULK INGREDIENT",
+      "dosage_form": "POWDER",
+      "spl_id": "5bec551d-42a7-06b7-e053-2a91aa0acb62",
+      "product_type": "BULK INGREDIENT",
+      "marketing_start_date": "20060828",
+      "product_id": "11712-830_5bec551d-42a7-06b7-e053-2a91aa0acb62",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "12613-2340",
+      "generic_name": "Ritonavir",
+      "labeler_name": "AbbVie Deutschland GmbH & Co Kg",
+      "active_ingredients": [
+        {
+          "name": "RITONAVIR",
+          "strength": "100 mg/1"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "12613-2340-1",
+          "description": "21330 TABLET, FILM COATED in 1 CARTON (12613-2340-1)",
+          "marketing_start_date": "02-AUG-22"
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "DRUG FOR FURTHER PROCESSING",
+      "dosage_form": "TABLET, FILM COATED",
+      "spl_id": "444f859c-649b-4ab7-a7c4-038a5f492680",
+      "product_type": "DRUG FOR FURTHER PROCESSING",
+      "marketing_start_date": "20220802",
+      "product_id": "12613-2340_444f859c-649b-4ab7-a7c4-038a5f492680",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "12784-454",
+      "generic_name": "Magaldrate",
+      "labeler_name": "SPI Pharma, Inc.",
+      "active_ingredients": [
+        {
+          "name": "MAGALDRATE",
+          "strength": "10 kg/100kg"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "12784-454-90",
+          "description": "900 kg in 1 DRUM (12784-454-90)",
+          "marketing_start_date": "21-MAY-20"
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "DRUG FOR FURTHER PROCESSING",
+      "dosage_form": "GEL",
+      "spl_id": "a629af8e-d2dc-240f-e053-2995a90ad859",
+      "product_type": "DRUG FOR FURTHER PROCESSING",
+      "marketing_start_date": "20200521",
+      "product_id": "12784-454_a629af8e-d2dc-240f-e053-2995a90ad859",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "14403-0018",
+      "generic_name": "Semaglutide",
+      "labeler_name": "Hybio Pharmaceutical Co., Ltd. (Pingshan Factory)",
+      "active_ingredients": [
+        {
+          "name": "SEMAGLUTIDE",
+          "strength": "1 g/g"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "14403-0018-7",
+          "description": "1 BOTTLE in 1 BAG (14403-0018-7)  / 20 g in 1 BOTTLE",
+          "marketing_start_date": "28-JUN-24"
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "BULK INGREDIENT",
+      "dosage_form": "POWDER",
+      "spl_id": "1bf0f02f-a970-eb17-e063-6394a90a1492",
+      "product_type": "BULK INGREDIENT",
+      "marketing_start_date": "20240628",
+      "product_id": "14403-0018_1bf0f02f-a970-eb17-e063-6394a90a1492",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "14593-864",
+      "generic_name": "Nisoldipine",
+      "labeler_name": "Emcure Pharmaceuticals Limited",
+      "active_ingredients": [
+        {
+          "name": "NISOLDIPINE",
+          "strength": "5 kg/5kg"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "14593-864-01",
+          "description": "5 kg in 1 JAR (14593-864-01)",
+          "marketing_start_date": "22-DEC-23"
+        },
+        {
+          "package_ndc": "14593-864-02",
+          "description": "15 kg in 1 DRUM (14593-864-02)",
+          "marketing_start_date": "22-DEC-23"
+        },
+        {
+          "package_ndc": "14593-864-03",
+          "description": "50 kg in 1 DRUM (14593-864-03)",
+          "marketing_start_date": "22-DEC-23"
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "BULK INGREDIENT",
+      "dosage_form": "POWDER",
+      "spl_id": "202b0d27-ac61-41eb-a7b7-6409fe87f9b8",
+      "product_type": "BULK INGREDIENT",
+      "marketing_start_date": "20231222",
+      "product_id": "14593-864_202b0d27-ac61-41eb-a7b7-6409fe87f9b8",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "15613-508",
+      "generic_name": "Dispersion of Zinc oxdie",
+      "labeler_name": "EZUF NL B.V.",
+      "active_ingredients": [
+        {
+          "name": "ZINC OXIDE",
+          "strength": "17.25 kg/25kg"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "15613-508-05",
+          "description": ".5 kg in 1 BOTTLE, PLASTIC (15613-508-05)",
+          "marketing_start_date": "06-JUL-21"
+        },
+        {
+          "package_ndc": "15613-508-25",
+          "description": "25 kg in 1 DRUM (15613-508-25)",
+          "marketing_start_date": "06-JUL-21"
+        }
+      ],
+      "listing_expiration_date": "20261231",
+      "openfda": {},
+      "marketing_category": "DRUG FOR FURTHER PROCESSING",
+      "dosage_form": "LIQUID",
+      "spl_id": "441a93bd-ef8b-b7bd-e063-6294a90af9ee",
+      "product_type": "DRUG FOR FURTHER PROCESSING",
+      "marketing_start_date": "20210706",
+      "product_id": "15613-508_441a93bd-ef8b-b7bd-e063-6294a90af9ee",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "17228-7777",
+      "generic_name": "ticagrelor",
+      "labeler_name": "AstraZeneca AB",
+      "active_ingredients": [
+        {
+          "name": "TICAGRELOR",
+          "strength": "35 kg/35kg"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "17228-7777-2",
+          "description": "35 kg in 1 DRUM (17228-7777-2)",
+          "marketing_start_date": "10-FEB-14"
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "BULK INGREDIENT",
+      "dosage_form": "POWDER",
+      "spl_id": "825e2189-7723-4e4a-882a-e14a61f17869",
+      "product_type": "BULK INGREDIENT",
+      "marketing_start_date": "20140210",
+      "product_id": "17228-7777_825e2189-7723-4e4a-882a-e14a61f17869",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "17349-0011",
+      "generic_name": "DIVALPROEX SODIUM",
+      "labeler_name": "B.V. KATWIJK CHEMIE",
+      "active_ingredients": [
+        {
+          "name": "DIVALPROEX SODIUM",
+          "strength": "25 kg/25kg"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "17349-0011-1",
+          "description": "25 kg in 1 DRUM (17349-0011-1)",
+          "marketing_start_date": "12-DEC-02"
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "BULK INGREDIENT",
+      "dosage_form": "POWDER",
+      "spl_id": "ce3d2e20-87a7-cbdd-e053-2a95a90ae3ef",
+      "product_type": "BULK INGREDIENT",
+      "marketing_start_date": "20021212",
+      "product_id": "17349-0011_ce3d2e20-87a7-cbdd-e053-2a95a90ae3ef",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "22552-0052",
+      "generic_name": "Prednisolone",
+      "labeler_name": "Symbiotec Pharmalab Limited",
+      "active_ingredients": [
+        {
+          "name": "PREDNISOLONE",
+          "strength": "1 kg/kg"
+        }
+      ],
+      "finished": false,
+      "packaging": [
+        {
+          "package_ndc": "22552-0052-1",
+          "description": "1 BAG in 1 DRUM (22552-0052-1)  / 1 BAG in 1 BAG / 1 kg in 1 BAG",
+          "marketing_start_date": "01-SEP-20"
+        },
+        {
+          "package_ndc": "22552-0052-3",
+          "description": "1 BAG in 1 DRUM (22552-0052-3)  / 1 BAG in 1 BAG / 5 kg in 1 BAG",
+          "marketing_start_date": "01-SEP-20"
+        },
+        {
+          "package_ndc": "22552-0052-5",
+          "description": "1 BAG in 1 DRUM (22552-0052-5)  / 1 BAG in 1 BAG / 10 kg in 1 BAG",
+          "marketing_start_date": "01-SEP-20"
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {},
+      "marketing_category": "BULK INGREDIENT",
+      "dosage_form": "POWDER",
+      "spl_id": "4615e61d-1c71-e75a-e063-6294a90ab31e",
+      "product_type": "BULK INGREDIENT",
+      "marketing_start_date": "20200901",
+      "product_id": "22552-0052_4615e61d-1c71-e75a-e063-6294a90ab31e",
+      "brand_name_base": null
+    },
+    {
+      "product_ndc": "10056-045",
+      "generic_name": "SALICYLIC ACID",
+      "labeler_name": "Access Business Group LLC",
+      "brand_name": "Artistry Studio Done With Zit Acne Treatment Clearing Gel",
+      "active_ingredients": [
+        {
+          "name": "SALICYLIC ACID",
+          "strength": "20 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "10056-045-00",
+          "description": "1 TUBE in 1 CARTON (10056-045-00)  / 30 mL in 1 TUBE",
+          "marketing_start_date": "20210623",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20261231",
+      "openfda": {
+        "manufacturer_name": [
+          "Access Business Group LLC"
+        ],
+        "rxcui": [
+          "346298"
+        ],
+        "spl_set_id": [
+          "7a9bb4a0-c463-44e8-90a3-12bd58829f9d"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "O414PZ4LPZ"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "GEL",
+      "spl_id": "08372a75-e89d-3a6d-e063-6394a90a90a6",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20210623",
+      "product_id": "10056-045_08372a75-e89d-3a6d-e063-6394a90a90a6",
+      "application_number": "M006",
+      "brand_name_base": "Artistry Studio Done With Zit Acne Treatment Clearing Gel"
+    },
+    {
+      "product_ndc": "10019-115",
+      "generic_name": "Esmolol Hydrochloride",
+      "labeler_name": "Baxter Healthcare Company",
+      "brand_name": "Brevibloc",
+      "active_ingredients": [
+        {
+          "name": "ESMOLOL HYDROCHLORIDE",
+          "strength": "10 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "10019-115-01",
+          "description": "25 VIAL in 1 CARTON (10019-115-01)  / 10 mL in 1 VIAL (10019-115-39)",
+          "marketing_start_date": "19861231",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Baxter Healthcare Company"
+        ],
+        "rxcui": [
+          "979432",
+          "979434",
+          "1736541",
+          "1736543",
+          "1736546",
+          "1736547"
+        ],
+        "spl_set_id": [
+          "595cc3d5-1306-4828-aefa-5595219ffd62"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "V05260LC8D"
+        ]
+      },
+      "marketing_category": "NDA",
+      "dosage_form": "INJECTION",
+      "spl_id": "bdacaca6-d18e-41c8-817b-5e50df336ad1",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "INTRAVENOUS"
+      ],
+      "marketing_start_date": "19861231",
+      "product_id": "10019-115_bdacaca6-d18e-41c8-817b-5e50df336ad1",
+      "application_number": "NDA019386",
+      "brand_name_base": "Brevibloc",
+      "pharm_class": [
+        "Adrenergic beta-Antagonists [MoA]",
+        "beta-Adrenergic Blocker [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "0074-0282",
+      "generic_name": "pivekimab sunirine-pvzy",
+      "labeler_name": "AbbVie Inc.",
+      "brand_name": "DECNUPAZ",
+      "active_ingredients": [
+        {
+          "name": "PIVEKIMAB SUNIRINE",
+          "strength": "2 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "0074-0282-02",
+          "description": "1 VIAL, SINGLE-DOSE in 1 CARTON (0074-0282-02)  / 1.15 mL in 1 VIAL, SINGLE-DOSE",
+          "marketing_start_date": "20260527",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "AbbVie Inc."
+        ],
+        "rxcui": [
+          "2744303",
+          "2744309"
+        ],
+        "spl_set_id": [
+          "508b6ff8-601d-4901-a7a5-816141134054"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "L15LO3W1XX"
+        ]
+      },
+      "marketing_category": "BLA",
+      "dosage_form": "INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",
+      "spl_id": "a7f31acd-4120-420a-ab5d-10415866e41a",
+      "product_type": "HUMAN PRESCRIPTION DRUG",
+      "route": [
+        "INTRAVENOUS"
+      ],
+      "marketing_start_date": "20260527",
+      "product_id": "0074-0282_a7f31acd-4120-420a-ab5d-10415866e41a",
+      "application_number": "BLA761460",
+      "brand_name_base": "DECNUPAZ"
+    },
+    {
+      "product_ndc": "37835-852",
+      "generic_name": "Diphenhydramine HCl",
+      "labeler_name": "Bi-Mart",
+      "brand_name": "Diphenhydramine HCl Maximum Strength",
+      "brand_name_suffix": "Maximum Strength",
+      "active_ingredients": [
+        {
+          "name": "DIPHENHYDRAMINE HYDROCHLORIDE",
+          "strength": "50 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "37835-852-50",
+          "description": "50 TABLET in 1 BOTTLE (37835-852-50)",
+          "marketing_start_date": "20250501",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Bi-Mart"
+        ],
+        "rxcui": [
+          "1085945"
+        ],
+        "spl_set_id": [
+          "b89c80aa-27ae-4fce-b574-8ee64bbae275"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0071357904839"
+        ],
+        "unii": [
+          "TC2D6JAD40"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "TABLET",
+      "spl_id": "5ee9bf83-ab35-5047-e063-6294a90a40f7",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20250501",
+      "product_id": "37835-852_5ee9bf83-ab35-5047-e063-6294a90a40f7",
+      "application_number": "M010",
+      "brand_name_base": "Diphenhydramine HCl",
+      "pharm_class": [
+        "Histamine H1 Receptor Antagonists [MoA]",
+        "Histamine-1 Receptor Antagonist [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "41163-421",
+      "generic_name": "Aspirin, Anhydrous Citric Acid, Sodium Bicarbonate",
+      "labeler_name": "United Natural Foods, Inc. dba UNFI",
+      "brand_name": "Equaline Effervescent Antacid and Pain Relief",
+      "active_ingredients": [
+        {
+          "name": "ASPIRIN",
+          "strength": "325 mg/1"
+        },
+        {
+          "name": "SODIUM BICARBONATE",
+          "strength": "1916 mg/1"
+        },
+        {
+          "name": "ANHYDROUS CITRIC ACID",
+          "strength": "1000 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "41163-421-68",
+          "description": "18 POUCH in 1 CARTON (41163-421-68)  / 2 TABLET, EFFERVESCENT in 1 POUCH",
+          "marketing_start_date": "20141116",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "United Natural Foods, Inc. dba UNFI"
+        ],
+        "rxcui": [
+          "1536675"
+        ],
+        "spl_set_id": [
+          "739237a5-cc62-8ad6-e053-2991aa0a91f8"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0041163233126"
+        ],
+        "nui": [
+          "N0000000160",
+          "N0000008836",
+          "M0001335",
+          "N0000175722",
+          "N0000175578",
+          "N0000008832",
+          "N0000175833",
+          "N0000175835",
+          "N0000175980",
+          "N0000008556",
+          "N0000175089"
+        ],
+        "pharm_class_moa": [
+          "Cyclooxygenase Inhibitors [MoA]",
+          "Acidifying Activity [MoA]",
+          "Calcium Chelating Activity [MoA]"
+        ],
+        "pharm_class_pe": [
+          "Decreased Prostaglandin Production [PE]",
+          "Decreased Platelet Aggregation [PE]",
+          "Decreased Coagulation Factor Activity [PE]"
+        ],
+        "pharm_class_cs": [
+          "Anti-Inflammatory Agents, Non-Steroidal [CS]"
+        ],
+        "pharm_class_epc": [
+          "Nonsteroidal Anti-inflammatory Drug [EPC]",
+          "Platelet Aggregation Inhibitor [EPC]",
+          "Calculi Dissolution Agent [EPC]",
+          "Anti-coagulant [EPC]"
+        ],
+        "unii": [
+          "R16CO5Y76E",
+          "8MDF5V39QO",
+          "XF417D3PSL"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "TABLET, EFFERVESCENT",
+      "spl_id": "61ac0426-b0c9-403d-e063-6394a90ab175",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20141116",
+      "product_id": "41163-421_61ac0426-b0c9-403d-e063-6394a90ab175",
+      "application_number": "M013",
+      "brand_name_base": "Equaline Effervescent Antacid and Pain Relief",
+      "pharm_class": [
+        "Acidifying Activity [MoA]",
+        "Alkalinizing Activity [MoA]",
+        "Anti-Inflammatory Agents",
+        "Non-Steroidal [CS]",
+        "Anti-coagulant [EPC]",
+        "Calcium Chelating Activity [MoA]",
+        "Calculi Dissolution Agent [EPC]",
+        "Cyclooxygenase Inhibitors [MoA]",
+        "Decreased Coagulation Factor Activity [PE]",
+        "Decreased Platelet Aggregation [PE]",
+        "Decreased Prostaglandin Production [PE]",
+        "Nonsteroidal Anti-inflammatory Drug [EPC]",
+        "Platelet Aggregation Inhibitor [EPC]"
+      ]
+    },
+    {
+      "product_ndc": "41167-1002",
+      "generic_name": "Calcium carbonate and Magnesium hydroxide",
+      "labeler_name": "Chattem, Inc.",
+      "brand_name": "Rolaids Extra Strength Fruit",
+      "active_ingredients": [
+        {
+          "name": "CALCIUM CARBONATE",
+          "strength": "675 mg/1"
+        },
+        {
+          "name": "MAGNESIUM HYDROXIDE",
+          "strength": "135 mg/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "41167-1002-3",
+          "description": "3 PACKAGE in 1 CELLO PACK (41167-1002-3)  / 10 TABLET, CHEWABLE in 1 PACKAGE (41167-1002-4)",
+          "marketing_start_date": "20130901",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Chattem, Inc."
+        ],
+        "rxcui": [
+          "476549",
+          "642355"
+        ],
+        "spl_set_id": [
+          "ce2af1a6-0387-41e5-ad06-85b790bd4120"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "upc": [
+          "0041167100233",
+          "0041167100240"
+        ],
+        "unii": [
+          "H0G9379FGK",
+          "NBZ3QY004S"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "TABLET, CHEWABLE",
+      "spl_id": "51f87acf-6107-4be9-b6ef-55abb3488740",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20130901",
+      "product_id": "41167-1002_51f87acf-6107-4be9-b6ef-55abb3488740",
+      "application_number": "M001",
+      "brand_name_base": "Rolaids Extra Strength Fruit",
+      "pharm_class": [
+        "Blood Coagulation Factor [EPC]",
+        "Calcium [CS]",
+        "Calculi Dissolution Agent [EPC]",
+        "Cations",
+        "Divalent [CS]",
+        "Increased Coagulation Factor Activity [PE]",
+        "Increased Large Intestinal Motility [PE]",
+        "Inhibition Large Intestine Fluid/Electrolyte Absorption [PE]",
+        "Inhibition Small Intestine Fluid/Electrolyte Absorption [PE]",
+        "Magnesium Ion Exchange Activity [MoA]",
+        "Osmotic Activity [MoA]",
+        "Osmotic Laxative [EPC]",
+        "Phosphate Binder [EPC]",
+        "Phosphate Chelating Activity [MoA]",
+        "Stimulation Large Intestine Fluid/Electrolyte Secretion [PE]"
+      ]
+    },
+    {
+      "product_ndc": "41250-350",
+      "generic_name": "menthol, unspecified form",
+      "labeler_name": "Meijer Distribution, Inc",
+      "brand_name": "Meijer Maximum Strength Pain Relieving Analgesic",
+      "brand_name_suffix": "Analgesic",
+      "active_ingredients": [
+        {
+          "name": "MENTHOL, UNSPECIFIED FORM",
+          "strength": "160 mg/mL"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "41250-350-01",
+          "description": "1 BOTTLE, WITH APPLICATOR in 1 CARTON (41250-350-01)  / 74 mL in 1 BOTTLE, WITH APPLICATOR",
+          "marketing_start_date": "20190224",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Meijer Distribution, Inc"
+        ],
+        "rxcui": [
+          "866084"
+        ],
+        "spl_set_id": [
+          "bd6f04f9-a23b-45f6-bce2-1ef7203198e1"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "L7T10EIP3A"
+        ]
+      },
+      "marketing_category": "OTC MONOGRAPH DRUG",
+      "dosage_form": "LIQUID",
+      "spl_id": "2c052527-8626-4799-8c2c-1ebaa310890c",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "TOPICAL"
+      ],
+      "marketing_start_date": "20190224",
+      "product_id": "41250-350_2c052527-8626-4799-8c2c-1ebaa310890c",
+      "application_number": "M017",
+      "brand_name_base": "Meijer Maximum Strength Pain Relieving"
+    },
+    {
+      "product_ndc": "37662-1639",
+      "generic_name": "Dulcamara",
+      "labeler_name": "Hahnemann Laboratories, INC.",
+      "brand_name": "Dulcamara",
+      "active_ingredients": [
+        {
+          "name": "SOLANUM DULCAMARA TOP",
+          "strength": "12 [hp_C]/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "37662-1639-1",
+          "description": "200 PELLET in 1 VIAL, GLASS (37662-1639-1)",
+          "marketing_start_date": "20221003",
+          "sample": false
+        },
+        {
+          "package_ndc": "37662-1639-2",
+          "description": "1200 PELLET in 1 BOTTLE, GLASS (37662-1639-2)",
+          "marketing_start_date": "20221003",
+          "sample": false
+        },
+        {
+          "package_ndc": "37662-1639-3",
+          "description": "4000 PELLET in 1 BOTTLE, GLASS (37662-1639-3)",
+          "marketing_start_date": "20221003",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Hahnemann Laboratories, INC."
+        ],
+        "spl_set_id": [
+          "e9c7e259-dbae-271a-e053-2995a90aa178"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "KPS1B1162N"
+        ]
+      },
+      "marketing_category": "UNAPPROVED HOMEOPATHIC",
+      "dosage_form": "PELLET",
+      "spl_id": "e9c7e259-dbaf-271a-e053-2995a90aa178",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20221003",
+      "product_id": "37662-1639_e9c7e259-dbaf-271a-e053-2995a90aa178",
+      "brand_name_base": "Dulcamara"
+    },
+    {
+      "product_ndc": "37662-1869",
+      "generic_name": "Natrum Bromatum",
+      "labeler_name": "Hahnemann Laboratories, INC.",
+      "brand_name": "Natrum Bromatum",
+      "active_ingredients": [
+        {
+          "name": "SODIUM BROMIDE",
+          "strength": "1 [hp_Q]/1"
+        }
+      ],
+      "finished": true,
+      "packaging": [
+        {
+          "package_ndc": "37662-1869-1",
+          "description": "10000 PELLET in 1 BOTTLE, GLASS (37662-1869-1)",
+          "marketing_start_date": "20221107",
+          "sample": false
+        }
+      ],
+      "listing_expiration_date": "20271231",
+      "openfda": {
+        "manufacturer_name": [
+          "Hahnemann Laboratories, INC."
+        ],
+        "spl_set_id": [
+          "ececf4c5-69e6-c2fd-e053-2995a90ab78e"
+        ],
+        "is_original_packager": [
+          true
+        ],
+        "unii": [
+          "LC1V549NOM"
+        ]
+      },
+      "marketing_category": "UNAPPROVED HOMEOPATHIC",
+      "dosage_form": "PELLET",
+      "spl_id": "ececf4c5-69e7-c2fd-e053-2995a90ab78e",
+      "product_type": "HUMAN OTC DRUG",
+      "route": [
+        "ORAL"
+      ],
+      "marketing_start_date": "20221107",
+      "product_id": "37662-1869_ececf4c5-69e7-c2fd-e053-2995a90ab78e",
+      "brand_name_base": "Natrum Bromatum"
+    }
+  ]
+}

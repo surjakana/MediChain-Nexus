@@ -1,0 +1,40 @@
+Module,Action,platform_admin,manufacturer_admin,supplier,production_manager,manufacturing_operator,quality_analyst,quality_approver,warehouse_manager,distributor_wholesaler,pharmacy,regulator_auditor,consumer,Notes
+Platform,Apply / register organization,Allow,Allow,Allow,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Public/new org onboarding request
+Platform,Approve or suspend organization,Allow,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Platform admin only; cannot approve product quality
+Platform,Manage users & org roles,Allow,Allow (own org),Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Scoped to tenant_id
+Platform,Manage physical locations (GLN),Allow,Allow (own org),Allow (own org),Deny,Deny,Deny,Deny,Allow (own org),Allow (own org),Allow (own org),Deny,Deny,Own tenant locations only
+Platform,View audit logs & integrity status,Allow,Allow (own org),Deny,Deny,Deny,Allow (own org),Allow (own org),Deny,Deny,Deny,Allow (scoped),Deny,Append-only; read-only
+Products,Create / configure product master,Deny,Allow,Deny,Allow,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Medicine-agnostic attributes & profiles
+Products,Approve / publish product profiles,Deny,Allow,Deny,Deny,Deny,Deny,Allow,Deny,Deny,Deny,Deny,Deny,Versioned and audited
+Suppliers & Materials,Register / qualify supplier,Deny,Allow,Deny,Deny,Deny,Allow,Allow,Deny,Deny,Deny,Deny,Deny,Approved supplier list per material
+Suppliers & Materials,Create raw material & specification draft,Deny,Allow,Deny,Deny,Deny,Allow,Deny,Deny,Deny,Deny,Deny,Deny,Draft version only
+Suppliers & Materials,Approve material specification version,Deny,Deny,Deny,Deny,Deny,Deny,Allow,Deny,Deny,Deny,Deny,Deny,Maker-checker; immutable once approved
+Suppliers & Materials,Submit material lot & CoA,Deny,Allow,Allow,Deny,Deny,Deny,Deny,Allow,Deny,Deny,Deny,Deny,New lot starts in quarantine
+Suppliers & Materials,Upload lab results / enter test results,Deny,Deny,Deny,Deny,Deny,Allow,Deny,Deny,Deny,Deny,Deny,Deny,OOS auto-quarantines lot
+Suppliers & Materials,Approve or reject material lot (QC),Deny,Deny,Deny,Deny,Deny,Submit only,Approve (not submitter),Deny,Deny,Deny,Deny,Deny,Maker-checker enforced
+Manufacturing,Create / edit master formula draft,Deny,Allow,Deny,Allow,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Versioned under change control
+Manufacturing,Approve master formula version,Deny,Deny,Deny,Deny,Deny,Deny,Allow (not submitter),Deny,Deny,Deny,Deny,Deny,Maker-checker + e-signature
+Manufacturing,Create / authorize manufacturing order,Deny,Allow,Deny,Allow,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Requires approved formula & lots
+Manufacturing,Scan & dispense material lot,Deny,Deny,Deny,Deny,Allow,Deny,Deny,Allow,Deny,Deny,Deny,Deny,Blocked if unapproved/expired/quarantined; critical requires 2nd check
+Manufacturing,Reconcile batch material quantities,Deny,Deny,Deny,Allow,Allow,Allow,Deny,Deny,Deny,Deny,Deny,Deny,Out-of-tolerance blocks next step + deviation
+Quality,Create batch & record in-process checks,Deny,Deny,Deny,Allow,Allow,Allow,Deny,Deny,Deny,Deny,Deny,Deny,Batch starts in_production
+Quality,Submit finished-product QC & CoA decision,Deny,Deny,Deny,Deny,Deny,Allow,Deny,Deny,Deny,Deny,Deny,Deny,Moves batch to pending_qc
+Quality,Approve batch release / reject / quarantine,Deny,Deny,Deny,Deny,Deny,Deny,Allow (not submitter),Deny,Deny,Deny,Deny,Deny,Maker-checker + e-signature; blocked if open deviation/OOS
+Quality,Open deviation / CAPA,Deny,Allow,Deny,Allow,Allow,Allow,Allow,Allow,Deny,Deny,Deny,Deny,Audited quality record
+Quality,Close CAPA / deviation,Deny,Deny,Deny,Deny,Deny,Submit only,Approve (not submitter),Deny,Deny,Deny,Deny,Deny,Independent quality approval
+Storage,Enter storage condition record,Deny,Allow,Deny,Allow,Allow,Allow,Deny,Allow,Allow,Allow,Deny,Deny,Excursion triggers automatic storage_hold
+Storage,Clear storage_hold or quality hold,Deny,Deny,Deny,Deny,Deny,Submit only,Approve (not submitter),Deny,Deny,Deny,Deny,Deny,Maker-checker required
+Serialization,Generate serials & commission units,Deny,Allow,Deny,Allow,Allow,Deny,Deny,Allow,Deny,Deny,Deny,Deny,Bound to valid batch; unique GTIN+serial
+Serialization,Aggregate / disaggregate packaging,Deny,Deny,Deny,Allow,Allow,Deny,Deny,Allow,Allow,Deny,Deny,Deny,Parent-child SSCC/GTIN hierarchy
+Supply Chain,Create & dispatch shipment,Deny,Allow,Deny,Allow,Deny,Deny,Deny,Allow,Allow,Deny,Deny,Deny,Requires Released batch & no holds
+Supply Chain,Acknowledge shipment receipt,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Allow,Allow,Allow,Deny,Deny,Short receipt opens discrepancy
+Supply Chain,Dispense unit to consumer,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Deny,Allow,Deny,Deny,Requires Released batch & valid expiry & custody
+Supply Chain,Process return & physical inspection,Deny,Deny,Deny,Deny,Deny,Allow,Deny,Allow,Allow,Allow,Deny,Deny,Returned unit requires verification to restock
+Recall,Initiate recall / apply recall_hold,Deny,Allow (own),Deny,Deny,Deny,Allow (own),Allow (own),Deny,Deny,Deny,Deny,Deny,Overrides FEFO and normal transfers
+Recall,Acknowledge recall & submit return counts,Deny,Allow,Deny,Deny,Deny,Deny,Deny,Allow,Allow,Allow,Deny,Deny,Tracked per custodian
+Recall,Close recall,Deny,Deny,Deny,Deny,Deny,Submit only,Approve (not submitter),Deny,Deny,Deny,Deny,Deny,Maker-checker required
+Public,Verify pack (/public/verify),Allow,Allow,Allow,Allow,Allow,Allow,Allow,Allow,Allow,Allow,Allow,Allow,Public; returns non-sensitive status only
+Public,Report suspicious product (/public/reports),Allow,Allow,Allow,Allow,Allow,Allow,Allow,Allow,Allow,Allow,Allow,Allow,Minimal data + optional image
+Intelligence & Audit,View risk / insider alerts & graph impact,Deny,Allow (own),Deny,Deny,Deny,Allow (own),Allow (own),Deny,Deny,Deny,Allow (scoped),Deny,Work-action monitoring only
+Intelligence & Audit,Accept / reject AI recommendation,Deny,Deny,Deny,Deny,Deny,Allow,Allow,Deny,Deny,Deny,Deny,Deny,Human decision logged; AI never auto-releases
+Intelligence & Audit,Verify audit chain & Merkle proofs,Allow,Allow (own),Deny,Deny,Deny,Allow (own),Allow (own),Deny,Deny,Deny,Allow (scoped),Deny,Tamper-evident verification

@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl" type="text/xsl"?>
+<document xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="c50b78d3-7759-4c32-8e7c-6e4fe1b615f6"/>
+   <code code="50577-6" codeSystem="2.16.840.1.113883.6.1" displayName="OTC ANIMAL DRUG LABEL"/>
+   <title>OZIPCO CHICKEN DEWORMER FENBENDAZOLE 20%</title>
+   <effectiveTime value="20261224"/>
+   <setId root="18bc33d9-ba3c-401b-a8cb-f4c773c1a010"/>
+   <versionNumber value="1"/>
+   <author>
+      <assignedEntity>
+         <representedOrganization>
+            <id root="1.3.6.1.4.1.519.1" extension="123898597"/>
+            <name>Fast Sold LLC</name>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section ID="L9aa380b7-da65-4435-b5e1-fbece4a12592">
+               <id root="1fad8710-6436-4a28-9bf8-9717663c10e6"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL product data elements section"/>
+               <title>Drug Listing Data Elements</title>
+               <text>
+                  <paragraph>OZIPCO Chicken Dewormer Fenbendazole 20% 50 mL</paragraph>
+               </text>
+               <effectiveTime value="20261224"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="86241-125" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>OZIPCO CHICKEN DEWORMER</name>
+                        <formCode code="C42994" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="SUSPENSION"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>fenbendazole</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator value="200" unit="mg"/>
+                              <denominator value="1" unit="mL"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="621BVT9M36" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>FENBENDAZOLE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="621BVT9M36" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>FENBENDAZOLE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="50" unit="mL"/>
+                              <denominator value="1" unit="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                              <asContent>
+                                 <quantity>
+                                    <numerator value="1" unit="1"/>
+                                    <denominator value="1" unit="1"/>
+                                 </quantity>
+                                 <containerPackagedProduct>
+                                    <code code="86241-125-01" codeSystem="2.16.840.1.113883.6.69"/>
+                                    <formCode code="C43182" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="CARTON"/>
+                                 </containerPackagedProduct>
+                              </asContent>
+                           </containerPackagedProduct>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20261224"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <approval>
+                           <id extension="NADA141449" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73593" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="NADA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="L76aa3386-1cde-4fce-9305-0deafeec6947">
+               <id root="ec010f58-936a-4f7f-a42f-ef528f520fbc"/>
+               <code code="55106-9" codeSystem="2.16.840.1.113883.6.1" displayName="OTC - ACTIVE INGREDIENT SECTION"/>
+               <title>Active ingredient</title>
+               <text>
+                  <paragraph>Fenbendazole 20% w/v (200 mg/mL)</paragraph>
+               </text>
+               <effectiveTime value="20261224"/>
+            </section>
+         </component>
+         <component>
+            <section ID="Ld8d47e69-51ca-42f7-a05a-8b6a9bb72b28">
+               <id root="f710ebbc-b625-45e2-b759-ccfacc5e2dd3"/>
+               <code code="50745-9" codeSystem="2.16.840.1.113883.6.1" displayName="VETERINARY INDICATIONS SECTION"/>
+               <title>Indications</title>
+               <text>
+                  <paragraph>For the treatment and control of adult roundworms (Ascaridia galli) and adult cecal worms (Heterakis gallinarum) in chickens.</paragraph>
+               </text>
+               <effectiveTime value="20261224"/>
+            </section>
+         </component>
+         <component>
+            <section ID="L6b8d1b6b-372f-4d2f-83d7-33df35fb1327">
+               <id root="d047829e-fc6d-4c1f-87b8-b62092af261b"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>Directions for use</title>
+               <text>
+                  <paragraph>Shake well before each use.</paragraph>
+                  <paragraph>Administer orally in drinking water.</paragraph>
+                  <paragraph>Use 1 mg fenbendazole per kg of total flock body weight once daily for 5 consecutive days.</paragraph>
+                  <paragraph>This is equivalent to 0.005 mL of product per kg of total flock body weight per day.</paragraph>
+                  <paragraph>Prepare fresh medicated drinking water daily and ensure it is the only source of drinking water during treatment.</paragraph>
+               </text>
+               <effectiveTime value="20261224"/>
+            </section>
+         </component>
+         <component>
+            <section ID="L9c78e0dd-4495-4950-a599-406d9562493d">
+               <id root="9bb36285-be90-45c0-8bca-ee7c527ec11f"/>
+               <code code="34071-1" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS SECTION"/>
+               <title>Warnings and cautions</title>
+               <text>
+                  <paragraph>KEEP OUT OF REACH OF CHILDREN.</paragraph>
+                  <paragraph>For animal use only. Not for human use.</paragraph>
+                  <paragraph>Consult a veterinarian before use in sick, debilitated, or stressed birds.</paragraph>
+                  <paragraph>Do not use in chicks under 2 weeks of age unless directed by a veterinarian.</paragraph>
+                  <paragraph>Use only as directed. Overdosing may increase the risk of adverse effects. If unexpected reactions occur, discontinue use and consult a veterinarian immediately.</paragraph>
+               </text>
+               <effectiveTime value="20261224"/>
+            </section>
+         </component>
+         <component>
+            <section ID="Lfb55ef1e-7a34-4214-b06c-8bd9480807a1">
+               <id root="6ca76c56-d91d-412c-95ba-eed67255b31c"/>
+               <code code="44425-7" codeSystem="2.16.840.1.113883.6.1" displayName="STORAGE AND HANDLING SECTION"/>
+               <title>Storage</title>
+               <text>
+                  <paragraph>Store below 25°C (77°F) in a cool, dry place.</paragraph>
+                  <paragraph>Protect from freezing and direct sunlight.</paragraph>
+                  <paragraph>Keep the container tightly closed.</paragraph>
+               </text>
+               <effectiveTime value="20261224"/>
+            </section>
+         </component>
+         <component>
+            <section ID="L4f85451a-f2eb-4a8b-85ec-6b4cf08f6c05">
+               <id root="2d768d99-4c8c-4ece-bfbd-d64ca268241b"/>
+               <code code="51727-6" codeSystem="2.16.840.1.113883.6.1" displayName="INACTIVE INGREDIENT SECTION"/>
+               <title>Inactive ingredients</title>
+               <text>
+                  <paragraph>Purified Water, Suspending Agents, Preservative.</paragraph>
+               </text>
+               <effectiveTime value="20261224"/>
+            </section>
+         </component>
+         <component>
+            <section ID="L3724b043-4429-459c-8d25-5823bb789342">
+               <id root="47d24bd8-4992-459d-a830-c01b1a79d50c"/>
+               <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+               <title>Other labeling information</title>
+               <text>
+                  <paragraph>For broilers, pullets, breeders, and laying hens.</paragraph>
+                  <paragraph>Broad-spectrum intestinal parasite control for chickens.</paragraph>
+                  <paragraph>Distributed by: Fast Sold LLC, 2280 Avocado Ave Unit 5, Melbourne, FL 32935-5547, United States.</paragraph>
+                  <paragraph>Phone: 9298220639</paragraph>
+                  <paragraph>Email: support@ozipco.us</paragraph>
+                  <paragraph>Website: www.fastsoldllc.com</paragraph>
+               </text>
+               <effectiveTime value="20261224"/>
+            </section>
+         </component>
+         <component>
+            <section ID="L1d955c84-54c2-4b4b-a9a8-650b205bb414">
+               <id root="8ddf3c57-f615-4b6c-a4df-c1638392167e"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <title>Principal Display Panel</title>
+               <text>
+                  <paragraph>OZIPCO CHICKEN DEWORMER</paragraph>
+                  <paragraph>Fenbendazole 20% (200 mg/mL) Oral Suspension</paragraph>
+                  <paragraph>NDC 86241-125-01</paragraph>
+                  <paragraph>Net Contents: 1.69 fl oz (50 mL)</paragraph>
+                  <paragraph>
+                     <renderMultiMedia referencedObject="Lbf66a168-02ea-4dfc-8cdb-e75bcf564b2a"/>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20261224"/>
+               <component>
+                  <observationMedia ID="Lbf66a168-02ea-4dfc-8cdb-e75bcf564b2a">
+                     <text>OZIPCO Chicken Dewormer 50 mL carton label</text>
+                     <value mediaType="image/jpeg" xsi:type="ED">
+                        <reference value="label_86241-125.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

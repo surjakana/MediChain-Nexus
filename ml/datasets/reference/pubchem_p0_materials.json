@@ -1,0 +1,75 @@
+[
+  {
+    "query_name": "Acetaminophen",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Acetaminophen/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+    "data": {
+      "PropertyTable": {
+        "Properties": [
+          {
+            "CID": 1983,
+            "MolecularFormula": "C8H9NO2",
+            "MolecularWeight": "151.16",
+            "ConnectivitySMILES": "CC(=O)NC1=CC=C(C=C1)O",
+            "InChIKey": "RZVAJINKPMORJF-UHFFFAOYSA-N"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_name": "Microcrystalline cellulose",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Microcrystalline%20cellulose/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+    "error": "HTTP Error 404: PUGREST.NotFound"
+  },
+  {
+    "query_name": "Magnesium stearate",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Magnesium%20stearate/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+    "data": {
+      "PropertyTable": {
+        "Properties": [
+          {
+            "CID": 11177,
+            "MolecularFormula": "C36H70MgO4",
+            "MolecularWeight": "591.2",
+            "ConnectivitySMILES": "CCCCCCCCCCCCCCCCCC(=O)[O-].CCCCCCCCCCCCCCCCCC(=O)[O-].[Mg+2]",
+            "InChIKey": "HQKMJHAJHXVSDF-UHFFFAOYSA-L"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_name": "Amoxicillin",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Amoxicillin/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+    "data": {
+      "PropertyTable": {
+        "Properties": [
+          {
+            "CID": 33613,
+            "MolecularFormula": "C16H19N3O5S",
+            "MolecularWeight": "365.4",
+            "ConnectivitySMILES": "CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=C(C=C3)O)N)C(=O)O)C",
+            "InChIKey": "LSQZJLSUYDQPKJ-NJBDSQKTSA-N"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query_name": "Ceftriaxone",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Ceftriaxone/property/MolecularFormula,MolecularWeight,CanonicalSMILES,InChIKey/JSON",
+    "data": {
+      "PropertyTable": {
+        "Properties": [
+          {
+            "CID": 5479530,
+            "MolecularFormula": "C18H18N8O7S3",
+            "MolecularWeight": "554.6",
+            "ConnectivitySMILES": "CN1C(=NC(=O)C(=O)N1)SCC2=C(N3C(C(C3=O)NC(=O)C(=NOC)C4=CSC(=N4)N)SC2)C(=O)O",
+            "InChIKey": "VAAUVRVFOQPIGI-SPQHTLEESA-N"
+          }
+        ]
+      }
+    }
+  }
+]

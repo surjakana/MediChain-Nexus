@@ -1,0 +1,125 @@
+{
+  "fixture_note": "Synthetic P0 baseline fixtures for MediChain Nexus. Quality limits are illustrative only (not pharmacopoeial standards).",
+  "products": [
+    {
+      "product_code": "MCN-TAB-001",
+      "brand_name": "Medipara 500",
+      "generic_name": "Paracetamol",
+      "dosage_form": "tablet",
+      "strength": "500 mg",
+      "route": "oral",
+      "market_status": "active",
+      "attribute_definitions": [
+        { "key": "tablets_per_strip", "type": "integer", "required": true, "min": 1 },
+        { "key": "strips_per_carton", "type": "integer", "required": true, "min": 1 },
+        { "key": "scored", "type": "boolean", "required": false }
+      ],
+      "attribute_values": {
+        "tablets_per_strip": 10,
+        "strips_per_carton": 10,
+        "scored": true
+      },
+      "packaging_profile": {
+        "saleable_unit": "strip",
+        "hierarchy": ["strip", "carton", "pallet"],
+        "units_per_carton": 10,
+        "cartons_per_pallet": 50
+      },
+      "storage_profile": {
+        "temp_min_c": 15.0,
+        "temp_max_c": 25.0,
+        "humidity_max_pct": 60.0,
+        "instructions": "Store in a dry place below 25 C, protected from light."
+      },
+      "quality_specification": {
+        "version": "1.0",
+        "status": "approved",
+        "tests": [
+          { "parameter": "Assay (Paracetamol)", "unit": "%", "min": 95.0, "max": 105.0 },
+          { "parameter": "Disintegration time", "unit": "min", "min": 0.0, "max": 15.0 },
+          { "parameter": "Average tablet weight", "unit": "mg", "min": 570.0, "max": 630.0 }
+        ]
+      }
+    },
+    {
+      "product_code": "MCN-SYR-002",
+      "brand_name": "Amoxiflow Oral Suspension",
+      "generic_name": "Amoxicillin",
+      "dosage_form": "syrup",
+      "strength": "125 mg / 5 mL",
+      "route": "oral",
+      "market_status": "active",
+      "attribute_definitions": [
+        { "key": "volume_ml", "type": "number", "required": true, "min": 10 },
+        { "key": "flavor", "type": "string", "required": false },
+        { "key": "reconstitution_required", "type": "boolean", "required": true }
+      ],
+      "attribute_values": {
+        "volume_ml": 100,
+        "flavor": "orange",
+        "reconstitution_required": true
+      },
+      "packaging_profile": {
+        "saleable_unit": "bottle",
+        "hierarchy": ["bottle", "carton", "pallet"],
+        "units_per_carton": 24,
+        "cartons_per_pallet": 40
+      },
+      "storage_profile": {
+        "temp_min_c": 15.0,
+        "temp_max_c": 25.0,
+        "humidity_max_pct": 65.0,
+        "instructions": "Store dry powder below 25 C; refrigerate after reconstitution."
+      },
+      "quality_specification": {
+        "version": "1.0",
+        "status": "approved",
+        "tests": [
+          { "parameter": "Assay (Amoxicillin)", "unit": "%", "min": 90.0, "max": 120.0 },
+          { "parameter": "pH (reconstituted)", "unit": "pH", "min": 5.0, "max": 7.5 },
+          { "parameter": "Moisture (dry powder)", "unit": "%", "min": 0.0, "max": 3.0 }
+        ]
+      }
+    },
+    {
+      "product_code": "MCN-INJ-003",
+      "brand_name": "CeftriGuard 1g",
+      "generic_name": "Ceftriaxone Sodium",
+      "dosage_form": "injection",
+      "strength": "1 g",
+      "route": "intravenous_intramuscular",
+      "market_status": "active",
+      "attribute_definitions": [
+        { "key": "container_type", "type": "string", "required": true },
+        { "key": "sterile", "type": "boolean", "required": true },
+        { "key": "vials_per_carton", "type": "integer", "required": true, "min": 1 }
+      ],
+      "attribute_values": {
+        "container_type": "glass_vial",
+        "sterile": true,
+        "vials_per_carton": 10
+      },
+      "packaging_profile": {
+        "saleable_unit": "vial",
+        "hierarchy": ["vial", "carton", "pallet"],
+        "units_per_carton": 10,
+        "cartons_per_pallet": 60
+      },
+      "storage_profile": {
+        "temp_min_c": 2.0,
+        "temp_max_c": 8.0,
+        "humidity_max_pct": 60.0,
+        "instructions": "Cold-chain sensitive demo profile: store between 2 C and 8 C."
+      },
+      "quality_specification": {
+        "version": "1.0",
+        "status": "approved",
+        "tests": [
+          { "parameter": "Assay (Ceftriaxone)", "unit": "%", "min": 90.0, "max": 115.0 },
+          { "parameter": "Sterility", "unit": "pass_fail", "expected": "pass" },
+          { "parameter": "Bacterial endotoxins", "unit": "EU/mg", "min": 0.0, "max": 0.2 }
+        ]
+      }
+    }
+  ]
+}
