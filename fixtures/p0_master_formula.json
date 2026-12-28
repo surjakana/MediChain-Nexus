@@ -1,0 +1,69 @@
+{
+  "fixture_note": "Synthetic P0 master formula and illustrative lab reports (not official pharmacopoeia standards).",
+  "master_formula": {
+    "formula_code": "MF-MCN-TAB-001",
+    "product_code": "MCN-TAB-001",
+    "version": "1.0",
+    "status": "approved",
+    "standard_batch_size": { "quantity": 100000, "unit": "tablets" },
+    "ingredients": [
+      {
+        "material_code": "RM-API-001",
+        "material_name": "Paracetamol API",
+        "planned_quantity": 50.0,
+        "unit": "kg",
+        "tolerance_pct": 2.0,
+        "critical_weighing": true,
+        "approved_suppliers": ["SUP-IND-001"]
+      },
+      {
+        "material_code": "RM-EXC-002",
+        "material_name": "Microcrystalline Cellulose",
+        "planned_quantity": 9.0,
+        "unit": "kg",
+        "tolerance_pct": 2.0,
+        "critical_weighing": false,
+        "approved_suppliers": ["SUP-IND-002"]
+      },
+      {
+        "material_code": "RM-EXC-003",
+        "material_name": "Magnesium Stearate",
+        "planned_quantity": 1.0,
+        "unit": "kg",
+        "tolerance_pct": 2.0,
+        "critical_weighing": false,
+        "approved_suppliers": ["SUP-IND-002"]
+      }
+    ]
+  },
+  "sample_lab_reports": [
+    {
+      "report_id": "LAB-SIM-PASS-001",
+      "data_origin": "synthetic",
+      "material_code": "RM-API-001",
+      "lot_number": "LOT-PARA-2026-01",
+      "method": "HPLC / KF Titration",
+      "instrument": "HPLC-04 (Simulated)",
+      "analyst": "qa.analyst.1",
+      "results": [
+        { "parameter": "Active ingredient purity", "value": 99.4, "unit": "%", "outcome": "within_specification" },
+        { "parameter": "Moisture", "value": 1.2, "unit": "%", "outcome": "within_specification" },
+        { "parameter": "Total impurities", "value": 0.18, "unit": "%", "outcome": "within_specification" }
+      ]
+    },
+    {
+      "report_id": "LAB-SIM-OOS-002",
+      "data_origin": "synthetic",
+      "material_code": "RM-API-001",
+      "lot_number": "LOT-PARA-2026-02",
+      "method": "HPLC / KF Titration",
+      "instrument": "HPLC-04 (Simulated)",
+      "analyst": "qa.analyst.1",
+      "results": [
+        { "parameter": "Active ingredient purity", "value": 99.4, "unit": "%", "outcome": "within_specification" },
+        { "parameter": "Moisture", "value": 1.2, "unit": "%", "outcome": "within_specification" },
+        { "parameter": "Total impurities", "value": 0.8, "unit": "%", "outcome": "out_of_specification" }
+      ]
+    }
+  ]
+}

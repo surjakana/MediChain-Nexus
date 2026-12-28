@@ -1,0 +1,99 @@
+{
+  "fixture_note": "Synthetic P0 materials and illustrative quality limits (not official pharmacopoeia standards).",
+  "suppliers": [
+    {
+      "supplier_code": "SUP-IND-001",
+      "name": "Apex Fine Chemicals Pvt Ltd",
+      "qualification_status": "approved"
+    },
+    {
+      "supplier_code": "SUP-IND-002",
+      "name": "Novus Excipients Ltd",
+      "qualification_status": "approved"
+    },
+    {
+      "supplier_code": "SUP-UNAPP-999",
+      "name": "Unverified Traders Inc",
+      "qualification_status": "pending"
+    }
+  ],
+  "raw_materials": [
+    {
+      "material_code": "RM-API-001",
+      "name": "Paracetamol API",
+      "category": "active_ingredient",
+      "default_unit": "kg",
+      "approved_suppliers": ["SUP-IND-001"],
+      "specification": {
+        "version": "1.0",
+        "status": "approved",
+        "parameters": [
+          { "name": "Active ingredient purity", "unit": "%", "min": 98.0, "max": 102.0 },
+          { "name": "Moisture", "unit": "%", "min": 0.0, "max": 2.0 },
+          { "name": "Total impurities", "unit": "%", "min": 0.0, "max": 0.5 }
+        ]
+      }
+    },
+    {
+      "material_code": "RM-EXC-002",
+      "name": "Microcrystalline Cellulose",
+      "category": "excipient",
+      "default_unit": "kg",
+      "approved_suppliers": ["SUP-IND-002"],
+      "specification": {
+        "version": "1.0",
+        "status": "approved",
+        "parameters": [
+          { "name": "Loss on drying", "unit": "%", "min": 0.0, "max": 7.0 },
+          { "name": "pH", "unit": "pH", "min": 5.0, "max": 7.5 }
+        ]
+      }
+    },
+    {
+      "material_code": "RM-EXC-003",
+      "name": "Magnesium Stearate",
+      "category": "excipient",
+      "default_unit": "kg",
+      "approved_suppliers": ["SUP-IND-002"],
+      "specification": {
+        "version": "1.0",
+        "status": "approved",
+        "parameters": [
+          { "name": "Loss on drying", "unit": "%", "min": 0.0, "max": 6.0 },
+          { "name": "Stearic acid assay", "unit": "%", "min": 40.0, "max": 100.0 }
+        ]
+      }
+    },
+    {
+      "material_code": "RM-API-004",
+      "name": "Amoxicillin Trihydrate API",
+      "category": "active_ingredient",
+      "default_unit": "kg",
+      "approved_suppliers": ["SUP-IND-001"],
+      "specification": {
+        "version": "1.0",
+        "status": "approved",
+        "parameters": [
+          { "name": "Assay (anhydrous basis)", "unit": "%", "min": 95.0, "max": 102.0 },
+          { "name": "Water content", "unit": "%", "min": 11.5, "max": 14.5 }
+        ]
+      }
+    },
+    {
+      "material_code": "RM-API-005",
+      "name": "Ceftriaxone Sodium Sterile API",
+      "category": "active_ingredient",
+      "default_unit": "kg",
+      "approved_suppliers": ["SUP-IND-001"],
+      "specification": {
+        "version": "1.0",
+        "status": "approved",
+        "parameters": [
+          { "name": "Assay (Ceftriaxone)", "unit": "%", "min": 90.0, "max": 102.0 },
+          { "name": "Water content", "unit": "%", "min": 8.0, "max": 11.0 },
+          { "name": "Sterility", "unit": "pass_fail", "expected": "pass" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main, develop]
+  push:
+    branches: [main, develop]
+
+jobs:
+  repo-sanity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required P0 structure exists
+        run: |
+          test -f docs/CONVENTIONS.md
+          test -f docs/PERMISSION_MATRIX.csv
+          test -f docs/ER_DIAGRAM.md
+          test -f infra/docker-compose.yml
+          test -f Makefile
+      - name: Check no .env committed
+        run: |
+          if git ls-files | grep -E '(^|/)\.env(\.|$)' | grep -v '\.env\.example$'; then
+            echo "Secret .env file committed!" && exit 1
+          fi

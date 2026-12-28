@@ -1,0 +1,74 @@
+[
+  {
+    "query": "ACETAMINOPHEN",
+    "url": "https://gsrs.ncats.nih.gov/api/v1/substances/search?q=ACETAMINOPHEN&top=3",
+    "matches": [
+      {
+        "uuid": "405063af-a864-4615-a28d-9aca37b0ec74",
+        "unii": "362O9ITL9D",
+        "name": "Acetaminophen",
+        "substanceClass": "chemical"
+      },
+      {
+        "uuid": "479bddef-8cb7-490c-9868-9eaf722dbac1",
+        "unii": "S6002H6J9F",
+        "name": "Acetaminophen sulfate",
+        "substanceClass": "chemical"
+      },
+      {
+        "uuid": "931f9817-78de-47e7-97cb-a3aff474c2b8",
+        "unii": "ZBS8UP9UUQ",
+        "name": "Acetaminophen sulfate potassium",
+        "substanceClass": "chemical"
+      }
+    ]
+  },
+  {
+    "query": "AMOXICILLIN",
+    "url": "https://gsrs.ncats.nih.gov/api/v1/substances/search?q=AMOXICILLIN&top=3",
+    "matches": [
+      {
+        "uuid": "5a24a6b3-be83-419f-b968-bb23a7c557e5",
+        "unii": "804826J2HU",
+        "name": "Amoxicillin",
+        "substanceClass": "chemical"
+      },
+      {
+        "uuid": "ed260728-1283-42bf-ac81-eccfa9e6c612",
+        "unii": "9EM05410Q9",
+        "name": "Amoxicillin anhydrous",
+        "substanceClass": "chemical"
+      },
+      {
+        "uuid": "e8b867fb-1003-4122-a06b-ec67f93f59fc",
+        "unii": "544Y3D6MYH",
+        "name": "Amoxicillin sodium",
+        "substanceClass": "chemical"
+      }
+    ]
+  },
+  {
+    "query": "CEFTRIAXONE",
+    "url": "https://gsrs.ncats.nih.gov/api/v1/substances/search?q=CEFTRIAXONE&top=3",
+    "matches": [
+      {
+        "uuid": "aa6aa6b7-a01c-4617-ae49-b227badaf9b4",
+        "unii": "75J73V1629",
+        "name": "CEFTRIAXONE",
+        "substanceClass": "chemical"
+      },
+      {
+        "uuid": "2b5f3d79-1d7b-4578-a7e2-034a64979d1a",
+        "unii": "023Z5BR09K",
+        "name": "CEFTRIAXONE SODIUM",
+        "substanceClass": "chemical"
+      },
+      {
+        "uuid": "d3d07061-efbd-4a4f-842e-948b276bf0e7",
+        "unii": "679WF9Q9W1",
+        "name": "2-METHYL-3-SULFANYL-1,2-DIHYDRO-1,2,4-TRIAZINE-5,6-DIONE",
+        "substanceClass": "chemical"
+      }
+    ]
+  }
+]
